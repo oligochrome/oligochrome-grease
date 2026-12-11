@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>AlcoolGrease FAQ & Documentation</title>
+<style>
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 32px auto; padding: 0 20px; line-height: 1.6; color: #222; background: #fafafa; }
+h1, h2, h3 { color: #1a1a1a; }
+.card { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 16px 20px; margin-bottom: 16px; }
+code { background: #eee; padding: 2px 5px; border-radius: 4px; }
+a { color: #1a73e8; text-decoration: none; }
+a:hover { text-decoration: underline; }
+@media (prefers-color-scheme: dark) {
+  body { background: #1e1e1e; color: #e0e0e0; }
+  h1, h2, h3 { color: #fff; }
+  .card { background: #252526; border-color: #3c3c3c; }
+  code { background: #333; }
+}
+</style></head>
+<body>
+  <h1>AlcoolGrease Documentation &amp; FAQ</h1>
+  <div class="card" id="Q101"><h3>#Q101 — Working with AlcoolGrease</h3><p>Click the AlcoolGrease toolbar icon to toggle active scripts on the current site or open the Dashboard to edit scripts.</p></div>
+  <div class="card" id="Q102"><h3>#Q102 — Installing New Userscripts</h3><p>Open any <code>.user.js</code> URL, drag-and-drop a script file onto the Dashboard, or import a backup archive in Utilities.</p></div>
+  <div class="card" id="Q103"><h3>#Q103 — Overwriting @include / @exclude Rules</h3><p>Open a script in the editor, switch to its <strong>Settings</strong> tab, and add custom User Includes, Matches, or Excludes.</p></div>
+  <div class="card" id="Q105"><h3>#Q105 — Syncing Scripts Across Browsers</h3><p>Configure Google Drive, Dropbox, OneDrive, Yandex, or WebDAV under <strong>Settings &rarr; Script Sync</strong> using your own OAuth client ID.</p></div>
+  <div class="card" id="Q106"><h3>#Q106 — Exporting &amp; Importing Scripts</h3><p>Use the <strong>Utilities</strong> tab in the Dashboard to export or import <code>.zip</code>, <code>.json</code>, or <code>.user.js</code> archives.</p></div>
+  <div class="card" id="Q204"><h3>#Q204 — Allowing Access to Local File URIs</h3><p>Open <code>chrome://extensions</code>, click <strong>Details</strong> on AlcoolGrease, and enable <strong>Allow access to file URLs</strong>.</p></div>
+  <div class="card" id="Q208"><h3>#Q208 — Sandbox / Content Script Injection Error</h3><p>Ensure User Scripts API / Developer Mode is enabled in <code>chrome://extensions</code> if a page CSP blocks inline script injection.</p></div>
+  <div class="card" id="Q303"><h3>#Q303 — Blacklisted Scripts</h3><p>Scripts matching local or configured blacklist rules are flagged for safety. Review rules in Settings.</p></div>
+  <div class="card" id="Q400"><h3>#Q400 — Viewing &amp; Editing GM Storage Values</h3><p>Open the script editor and select the <strong>Storage</strong> tab (visible when Config Mode is set to Beginner or Advanced) to inspect <code>GM_setValue</code> JSON data.</p></div>
+  <div class="card" id="Q402"><h3>#Q402 — External Editor Setup</h3><p>Use WebDAV sync or the built-in <code>127.0.0.1:8765 / 8766</code> local repo sync to edit scripts in an external IDE.</p></div>
+  <div class="card" id="Q404"><h3>#Q404 — @sandbox Values</h3><p><code>raw</code> runs in page context, <code>JavaScript</code> uses an isolated JS context, and <code>DOM</code> isolates both DOM and JS.</p></div>
+  <div class="card" id="Q600"><h3>#Q600 — Viewing Console Output</h3><p>Open Chrome DevTools (<code>Ctrl+Shift+I</code> / <code>F12</code>) on the target tab or inspect the extension Service Worker in <code>chrome://extensions</code>.</p></div>
+</body></html>
