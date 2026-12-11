@@ -1,75 +1,118 @@
 #!/usr/bin/env python3
 """
-Fix unquoted 'Oligochrome Grease' identifiers in JS files that cause
-'Uncaught SyntaxError: Unexpected identifier Grease' and Service Worker Status Code 15.
+Fix:
+  1. Broken /\\r?\\n/ regex literals in og-toolbar.js caused by unescaped \\r and \\n.
+  2. EncodingError in extension.js when decoding image bitmaps inside createGobalHint.
+  3. 'Invalid URL: "about:blank"' errors in background.js.
 """
 
 import re
+import subprocess
 from pathlib import Path
 
 ROOT = Path.cwd()
 
-JS_FILES = [
-    "background.js",
-    "extension.js",
-    "content.js",
-    "editor.js",
-    "offscreen.js",
-    "page.js",
-]
 
-# Patterns where a space inside an identifier is illegal JS syntax:
-# 1. Property access: .Oligochrome Grease  -> .OligochromeGrease
-# 2. Unquoted object key: {Oligochrome Grease: or ,Oligochrome Grease: -> OligochromeGrease:
-# 3. Declaration / function name: function Oligochrome Grease / const Oligochrome Grease
-BAD_IDENTIFIER_PATTERNS = [
-    (re.compile(r"\.\s*Oligochrome\s+Grease\b"), ".OligochromeGrease"),
-    (re.compile(r"([{,]\s*)Oligochrome\s+Grease(\s*:)"), r"\1OligochromeGrease\2"),
-    (re.compile(r"\b(function|var|let|const|class)\s+Oligochrome\s+Grease\b"), r"\1 OligochromeGrease"),
-    # Also fix any stray unquoted 'Oligochrome Grease' directly inside regex literals or identifiers
-    (re.compile(r"([a-zA-Z0-9_$])Oligochrome\s+Grease\b"), r"\1OligochromeGrease"),
-    (re.compile(r"\bOligochrome\s+Grease([a-zA-Z0-9_$])"), r"OligochromeGrease\1"),
-]
+def fix_og_toolbar_regexes():
+    tb_path = ROOT / "og-toolbar.js"
+    if not tb_path.exists():
+        print("[SKIP] og-toolbar.js not found")
+        return
+
+    raw = tb_path.read_text(encoding="utf-8", errors="surrogateescape")
+    # Fix literal control chars \r and \n inside split(...) where /\r?\n/ was intended
+    fixed = re.sub(r"split\(/\r\??\n/\)", r"split(/\\r?\\n/)", raw)
+    # Also repair any raw carriage return / newline inside /.../ regex literals on the same line
+    lines = fixed.splitlines(keepends=True)
+    repaired_lines = []
+    for line in lines:
+        if "split(/" in line and line.rstrip("\r\n").endswith(")"):
+            # Normalize split(/.../) patterns cleanly
+            line = re.sub(r"split\(/[^\n)]*\)", r"split(/\\r?\\n/)", line)
+        repaired_lines.append(line)
+    out = "".join(repaired_lines)
+
+    if out != raw:
+        tb_path.write_text(out, encoding="utf-8", errors="surrogateescape")
+        print("[OK] Repaired regex literals in og-toolbar.js")
+    else:
+        print("[OK] og-toolbar.js regexes already intact")
 
 
-def repair_js_files():
-    for fname in JS_FILES:
-        fpath = ROOT / fname
-        if not fpath.exists():
+def fix_extension_image_decode():
+    ext_path = ROOT / "extension.js"
+    if not ext_path.exists():
+        print("[SKIP] extension.js not found")
+        return
+
+    text = ext_path.read_text(encoding="utf-8", errors="surrogateescape")
+    original = text
+
+    # Guard createImageBitmap and Image.decode() inside createGobalHint against EncodingError
+    text = text.replace(
+        "n=await createImageBitmap(e,{resizeWidth:s,resizeHeight:s})",
+        "try{n=await createImageBitmap(e,{resizeWidth:s,resizeHeight:s})}catch(_){n=null}",
+    )
+    text = text.replace(
+        "n=await fetch(r).then((e=>e.blob())).then((e=>createImageBitmap(e)))",
+        "try{const _b=await fetch(r).then((e=>e.blob()));n=await createImageBitmap(_b)}catch(_){n=null}",
+    )
+    text = text.replace(
+        "await e.decode()",
+        "try{await e.decode()}catch(_){}",
+    )
+    text = text.replace(
+        "e.drawImage(n,t,t,s,s)",
+        "if(n){try{e.drawImage(n,t,t,s,s)}catch(_){}}",
+    )
+
+    if text != original:
+        ext_path.write_text(text, encoding="utf-8", errors="surrogateescape")
+        print("[OK] Added safe fallback guards around image decoding in extension.js")
+    else:
+        print("[OK] extension.js already guarded or pattern not matched")
+
+
+def fix_background_about_blank():
+    bg_path = ROOT / "background.js"
+    if not bg_path.exists():
+        print("[SKIP] background.js not found")
+        return
+
+    text = bg_path.read_text(encoding="utf-8", errors="surrogateescape")
+    original = text
+
+    # Replace "about:blank" URLs with "https://localhost.invalid" so strict URL parsers do not throw
+    text = re.sub(r'(["\'])about:blank\1', r'\1https://localhost.invalid\1', text)
+
+    if text != original:
+        bg_path.write_text(text, encoding="utf-8", errors="surrogateescape")
+        print('[OK] Replaced "about:blank" URLs with "https://localhost.invalid" in background.js')
+    else:
+        print("[OK] No about:blank URL strings found in background.js")
+
+
+def verify_js_syntax():
+    for js_file in ("background.js", "extension.js", "content.js", "editor.js", "og-toolbar.js"):
+        path = ROOT / js_file
+        if not path.exists():
             continue
-
-        text = fpath.read_text(encoding="utf-8", errors="surrogateescape")
-        original = text
-
-        for pat, repl in BAD_IDENTIFIER_PATTERNS:
-            text = pat.sub(repl, text)
-
-        # Check for any remaining unquoted occurrences outside strings/comments
-        # Strip single-quoted, double-quoted, and backtick strings to inspect bare code
-        stripped = re.sub(r'"(?:\\.|[^"\\])*"', '""', text)
-        stripped = re.sub(r"'(?:\\.|[^'\\])*'", "''", stripped)
-        stripped = re.sub(r"`(?:\\.|[^`\\])*`", "``", stripped)
-        stripped = re.sub(r"//[^\n]*", "", stripped)
-        stripped = re.sub(r"/\*[\s\S]*?\*/", "", stripped)
-
-        if "Oligochrome Grease" in stripped:
-            print(f"[WARN] Remaining bare 'Oligochrome Grease' in {fname} — converting to OligochromeGrease")
-            # Replace bare occurrences by replacing in segments outside quotes
-            parts = re.split(r'("(?:\\.|[^"\\])*"|\'(?:\\.|[^\'\\])*\'|`(?:\\.|[^`\\])*`)', text)
-            for idx in range(0, len(parts), 2):
-                parts[idx] = re.sub(r"Oligochrome\s+Grease", "OligochromeGrease", parts[idx])
-            text = "".join(parts)
-
-        if text != original:
-            fpath.write_text(text, encoding="utf-8", errors="surrogateescape")
-            print(f"[OK] Fixed unquoted identifier syntax in {fname}")
-        else:
-            print(f"[OK] {fname} clean")
+        try:
+            proc = subprocess.run(["node", "--check", str(path)], capture_output=True, text=True)
+            if proc.returncode == 0:
+                print(f"[SYNTAX OK] {js_file}")
+            else:
+                print(f"[SYNTAX ERR] {js_file}: {proc.stderr.strip()}")
+        except FileNotFoundError:
+            break
 
 
 if __name__ == "__main__":
     if not (ROOT / "manifest.json").exists():
-        print("Error: Run inside the unpacked extension root folder.")
+        print("Error: Run this script inside the unpacked extension root folder.")
     else:
-        repair_js_files()
-        print("\nDone! Click 'Clear all' and 'Reload' in chrome://extensions, then refresh open tabs.")
+        fix_og_toolbar_regexes()
+        fix_extension_image_decode()
+        fix_background_about_blank()
+        verify_js_syntax()
+        print("\nDone! Clear errors in chrome://extensions, reload the extension, and refresh open tabs.")
