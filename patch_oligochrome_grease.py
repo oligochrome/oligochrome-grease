@@ -1,97 +1,75 @@
 #!/usr/bin/env python3
 """
-Fix i18n key corruption, undefined .replace() in extension.js,
-and Extension context invalidated in content.js.
+Fix unquoted 'Oligochrome Grease' identifiers in JS files that cause
+'Uncaught SyntaxError: Unexpected identifier Grease' and Service Worker Status Code 15.
 """
 
-import json
 import re
 from pathlib import Path
 
 ROOT = Path.cwd()
 
+JS_FILES = [
+    "background.js",
+    "extension.js",
+    "content.js",
+    "editor.js",
+    "offscreen.js",
+    "page.js",
+]
 
-def fix_locales_preserve_keys():
-    """
-    Ensure JSON keys in _locales/*/messages.json keep their original English lookup names
-    (e.g. Tampermonkey / TM) while the visible 'message' text uses Oligochrome Grease / OG.
-    """
-    locales_dir = ROOT / "_locales"
-    if not locales_dir.exists():
-        return
-
-    fixed = 0
-    for msg_file in locales_dir.glob("*/messages.json"):
-        data = json.loads(msg_file.read_text(encoding="utf-8"))
-        new_data = {}
-        changed = False
-        for key, val in data.items():
-            # Restore original lookup keys that were accidentally renamed
-            orig_key = key.replace("Oligochrome_Grease", "Tampermonkey").replace("Oligochrome Grease", "Tampermonkey")
-            orig_key = re.sub(r"\bOG\b", "TM", orig_key)
-            if orig_key != key:
-                changed = True
-            if isinstance(val, dict) and "message" in val:
-                msg = val["message"]
-                msg = re.sub(r"(?:Tamper\s*Monkey|Alcool\s*Grease)", "Oligochrome Grease", msg, flags=re.I)
-                msg = re.sub(r"(?:Jan Biniok|Alcoolemia)", "Oligochrome", msg, flags=re.I)
-                val["message"] = msg
-            new_data[orig_key] = val
-        if changed:
-            msg_file.write_text(json.dumps(new_data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-            fixed += 1
-    print(f"[OK] Restored original lookup keys in {fixed} locale files (kept Oligochrome Grease messages)")
+# Patterns where a space inside an identifier is illegal JS syntax:
+# 1. Property access: .Oligochrome Grease  -> .OligochromeGrease
+# 2. Unquoted object key: {Oligochrome Grease: or ,Oligochrome Grease: -> OligochromeGrease:
+# 3. Declaration / function name: function Oligochrome Grease / const Oligochrome Grease
+BAD_IDENTIFIER_PATTERNS = [
+    (re.compile(r"\.\s*Oligochrome\s+Grease\b"), ".OligochromeGrease"),
+    (re.compile(r"([{,]\s*)Oligochrome\s+Grease(\s*:)"), r"\1OligochromeGrease\2"),
+    (re.compile(r"\b(function|var|let|const|class)\s+Oligochrome\s+Grease\b"), r"\1 OligochromeGrease"),
+    # Also fix any stray unquoted 'Oligochrome Grease' directly inside regex literals or identifiers
+    (re.compile(r"([a-zA-Z0-9_$])Oligochrome\s+Grease\b"), r"\1OligochromeGrease"),
+    (re.compile(r"\bOligochrome\s+Grease([a-zA-Z0-9_$])"), r"OligochromeGrease\1"),
+]
 
 
-def fix_js_bundles():
-    # 1. Fix extension.js: guard undefined string in createGobalHint & restore i18n key lookups
-    ext_path = ROOT / "extension.js"
-    if ext_path.exists():
-        text = ext_path.read_text(encoding="utf-8", errors="surrogateescape")
-        # Restore i18n lookup keys inside xt("...") calls
-        text = re.sub(
-            r'xt\("([^"]*)"\)',
-            lambda m: f'xt("{m.group(1).replace("Oligochrome_Grease", "Tampermonkey").replace("Oligochrome Grease", "Tampermonkey")}")',
-            text,
-        )
-        # Guard safeTagsReplace / global hint text against undefined: (e => { const t = ...; return (e || "").replace(...) })
-        text = text.replace(
-            'w.innerHTML=(e=>{const t=new RegExp(`[${Object.keys(P).map((e=>z(e))).join("")}]`,"g");return e.replace(t,(e=>P[e]||e))})(r)',
-            'w.innerHTML=(e=>{const t=new RegExp(`[${Object.keys(P).map((e=>z(e))).join("")}]`,"g");return String(e||"").replace(t,(e=>P[e]||e))})(r)',
-        )
-        ext_path.write_text(text, encoding="utf-8", errors="surrogateescape")
-        print("[OK] Patched extension.js (null-safe global hints & i18n key lookups)")
+def repair_js_files():
+    for fname in JS_FILES:
+        fpath = ROOT / fname
+        if not fpath.exists():
+            continue
 
-    # 2. Fix background.js: restore i18n key lookups & fix any broken og-faq.html regex/strings
-    bg_path = ROOT / "background.js"
-    if bg_path.exists():
-        text = bg_path.read_text(encoding="utf-8", errors="surrogateescape")
-        text = re.sub(
-            r'Qr\.getMessage\("([^"]*)"',
-            lambda m: f'Qr.getMessage("{m.group(1).replace("Oligochrome_Grease", "Tampermonkey").replace("Oligochrome Grease", "Tampermonkey")}"',
-            text,
-        )
-        # Fix any malformed replacement around og-faq.html
-        text = text.replace('chrome.runtime.getURL("og-faq.html#Q204")', 'chrome.runtime.getURL("og-faq.html") + "#Q204"')
-        bg_path.write_text(text, encoding="utf-8", errors="surrogateescape")
-        print("[OK] Patched background.js (i18n keys & faq URL)")
+        text = fpath.read_text(encoding="utf-8", errors="surrogateescape")
+        original = text
 
-    # 3. Fix content.js: silence 'Extension context invalidated' after extension reload
-    content_path = ROOT / "content.js"
-    if content_path.exists():
-        text = content_path.read_text(encoding="utf-8", errors="surrogateescape")
-        old_snippet = 'const t=cs[e];t&&t.postMessage(At({refreshId:Nn()}))'
-        new_snippet = 'const t=cs[e];try{t&&t.postMessage(At({refreshId:Nn()}))}catch(_){}'
-        if old_snippet in text:
-            text = text.replace(old_snippet, new_snippet)
-            content_path.write_text(text, encoding="utf-8", errors="surrogateescape")
-            print("[OK] Patched content.js to catch Extension context invalidated on reload")
+        for pat, repl in BAD_IDENTIFIER_PATTERNS:
+            text = pat.sub(repl, text)
+
+        # Check for any remaining unquoted occurrences outside strings/comments
+        # Strip single-quoted, double-quoted, and backtick strings to inspect bare code
+        stripped = re.sub(r'"(?:\\.|[^"\\])*"', '""', text)
+        stripped = re.sub(r"'(?:\\.|[^'\\])*'", "''", stripped)
+        stripped = re.sub(r"`(?:\\.|[^`\\])*`", "``", stripped)
+        stripped = re.sub(r"//[^\n]*", "", stripped)
+        stripped = re.sub(r"/\*[\s\S]*?\*/", "", stripped)
+
+        if "Oligochrome Grease" in stripped:
+            print(f"[WARN] Remaining bare 'Oligochrome Grease' in {fname} — converting to OligochromeGrease")
+            # Replace bare occurrences by replacing in segments outside quotes
+            parts = re.split(r'("(?:\\.|[^"\\])*"|\'(?:\\.|[^\'\\])*\'|`(?:\\.|[^`\\])*`)', text)
+            for idx in range(0, len(parts), 2):
+                parts[idx] = re.sub(r"Oligochrome\s+Grease", "OligochromeGrease", parts[idx])
+            text = "".join(parts)
+
+        if text != original:
+            fpath.write_text(text, encoding="utf-8", errors="surrogateescape")
+            print(f"[OK] Fixed unquoted identifier syntax in {fname}")
+        else:
+            print(f"[OK] {fname} clean")
 
 
 if __name__ == "__main__":
     if not (ROOT / "manifest.json").exists():
         print("Error: Run inside the unpacked extension root folder.")
     else:
-        fix_locales_preserve_keys()
-        fix_js_bundles()
-        print("\nDone! Click 'Clear all' on chrome://extensions -> Errors, then Reload the extension.")
+        repair_js_files()
+        print("\nDone! Click 'Clear all' and 'Reload' in chrome://extensions, then refresh open tabs.")
