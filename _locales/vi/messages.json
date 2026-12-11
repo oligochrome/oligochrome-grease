@@ -121,8 +121,8 @@
    "Add_Tag_to_System": {
       "message": "Thêm thẻ vào danh sách hệ thống"
    },
-   "Add_AlcoolGrease_to_the_site_s_content_csp": {
-      "message": "Thêm AlcoolGrease vào CSP của HTML"
+   "Add_Oligochrome Grease_to_the_site_s_content_csp": {
+      "message": "Thêm Oligochrome Grease vào CSP của HTML"
    },
    "Add_as_0clude0": {
       "message": "Thêm như $clude$",
@@ -164,8 +164,8 @@
    "All_tabs": {
       "message": "Tất cả các thẻ"
    },
-   "Allow_AlcoolGrease_to_collect_anonymous_statistics": {
-      "message": "Cho phép AlcoolGrease thu thập dữ liệu ẩn danh thông qua cài đặt Matomo tự lưu trữ. Nó sẽ giúp tôi cải thiện AlcoolGrease và xác định những mục tiêu mà tôi nên tập trung vào phát triển. Chỉ tắt đi nếu bạn không thích."
+   "Allow_Oligochrome Grease_to_collect_anonymous_statistics": {
+      "message": "Cho phép Oligochrome Grease thu thập dữ liệu ẩn danh thông qua cài đặt Matomo tự lưu trữ. Nó sẽ giúp tôi cải thiện Oligochrome Grease và xác định những mục tiêu mà tôi nên tập trung vào phát triển. Chỉ tắt đi nếu bạn không thích."
    },
    "Allow_communication_with_cooperate_pages": {
       "message": "Cho phép giao tiếp với các trang cộng tác."
@@ -207,7 +207,7 @@
       "message": "Một lỗi đã xảy ra trong khi nhập."
    },
    "An_internal_error_occured_Do_you_want_to_visit_the_forum_": {
-      "message": "Một lỗi nội bộ đã xảy ra. Nếu vấn đề vẫn còn tiếp diễn kể cả khi đã khởi động lại trình duyệt, hãy bấm OK và báo cáo vấn đề này trong diễn đàn.\n\nBạn có muốn ghé thăm diễn đàn AlcoolGrease không?"
+      "message": "Một lỗi nội bộ đã xảy ra. Nếu vấn đề vẫn còn tiếp diễn kể cả khi đã khởi động lại trình duyệt, hãy bấm OK và báo cáo vấn đề này trong diễn đàn.\n\nBạn có muốn ghé thăm diễn đàn Oligochrome Grease không?"
    },
    "Anonymous_statistics": {
       "message": "Thống kê ẩn danh"
@@ -251,7 +251,7 @@
       "message": "Áp dụng cập nhật"
    },
    "Are_you_sure_that_you_don_t_want_to_be_notified_of_updates_": {
-      "message": "Khi AlcoolGrease được cập nhật bởi trình duyệt của bạn, nó cũng sẽ khởi động lại. Không may là nó cỏ thể phá hỏng các tập lệnh đang chạy!\n\nBạn có chắc là bạn không muốn được thông báo về các cập nhật không?"
+      "message": "Khi Oligochrome Grease được cập nhật bởi trình duyệt của bạn, nó cũng sẽ khởi động lại. Không may là nó cỏ thể phá hỏng các tập lệnh đang chạy!\n\nBạn có chắc là bạn không muốn được thông báo về các cập nhật không?"
    },
    "Are_you_unsure_about_what__sandbox_value_to_use_": {
       "description": "A question asked by the service bot",
@@ -391,7 +391,7 @@
       "message": "Dọn hết"
    },
    "Click_here_to_allow_TM_to_access_the_following_hosts_0hostlist0": {
-      "message": "Hãy nháy OK để cho phép AlcoolGrease truy cập các máy lưu trữ sau:\n\n$hostlist$",
+      "message": "Hãy nháy OK để cho phép Oligochrome Grease truy cập các máy lưu trữ sau:\n\n$hostlist$",
       "placeholders": {
          "hostlist": {
             "content": "$1"
@@ -399,10 +399,10 @@
       }
    },
    "Click_here_to_allow_TM_to_make_use_of_a_proxy": {
-      "message": "Nháy OK để cho phép AlcoolGrease sử dụng một proxy."
+      "message": "Nháy OK để cho phép Oligochrome Grease sử dụng một proxy."
    },
    "Click_here_to_allow_TM_to_start_downloads": {
-      "message": "Nháy OK để cho phép AlcoolGrease tải xuống ngay lập tức."
+      "message": "Nháy OK để cho phép Oligochrome Grease tải xuống ngay lập tức."
    },
    "Click_here_to_install_it_": {
       "message": "Nháy vào đây để cài đặt nó."
@@ -568,13 +568,13 @@
    "Disabled": {
       "message": "Đã tắt"
    },
-   "Do_you_need_help_finding_AlcoolGrease_s_console_output_": {
+   "Do_you_need_help_finding_Oligochrome Grease_s_console_output_": {
       "description": "A question asked by the service bot",
-      "message": "Bạn có cần trợ giúp về việc tìm đầu ra console của AlcoolGrease không?"
+      "message": "Bạn có cần trợ giúp về việc tìm đầu ra console của Oligochrome Grease không?"
    },
-   "Do_you_need_help_installing_new_scripts_to_AlcoolGrease_": {
+   "Do_you_need_help_installing_new_scripts_to_Oligochrome Grease_": {
       "description": "A question asked by the service bot",
-      "message": "Bạn có cần trợ giúp việc cài đặt tập lệnh mới vào AlcoolGrease không?"
+      "message": "Bạn có cần trợ giúp việc cài đặt tập lệnh mới vào Oligochrome Grease không?"
    },
    "Do_you_need_help_syncing_all_your_installed_scripts_to_another_browser_": {
       "description": "A question asked by the service bot",
@@ -584,9 +584,9 @@
       "description": "A question asked by the service bot",
       "message": "Bạn có cần trợ giúp về việc xem và sửa các giá trị được lưu trữ bởi một tập lệnh người dùng không?"
    },
-   "Do_you_need_help_working_with_AlcoolGrease_": {
+   "Do_you_need_help_working_with_Oligochrome Grease_": {
       "description": "A question asked by the service bot",
-      "message": "Bạn có cần trợ giúp việc sử dụng AlcoolGrease không?"
+      "message": "Bạn có cần trợ giúp việc sử dụng Oligochrome Grease không?"
    },
    "Do_you_really_want_to_store_fixed_code_": {
       "message": "Tuỳ chọn '$option$' đã được bật!\n\nBạn có thực sự muốn lưu trữ mã nguồn đã được sửa không?",
@@ -596,9 +596,9 @@
          }
       }
    },
-   "Do_you_want_to_know_how_to_allow_AlcoolGrease_access_to_local_file_URIs_": {
+   "Do_you_want_to_know_how_to_allow_Oligochrome Grease_access_to_local_file_URIs_": {
       "description": "A question asked by the service bot",
-      "message": "Bạn có muốn biết cách cho phép AlcoolGrease truy cập vào các URI tệp cục bộ không?"
+      "message": "Bạn có muốn biết cách cho phép Oligochrome Grease truy cập vào các URI tệp cục bộ không?"
    },
    "Do_you_want_to_use_an_external_editor_to_edit_your_scripts__nWould_you_like_to_know_how_to_set_this_up_": {
       "description": "A question asked by the service bot",
@@ -959,7 +959,7 @@
       }
    },
    "Include_TM_settings": {
-      "message": "Bao gồm các thiết đặt AlcoolGrease"
+      "message": "Bao gồm các thiết đặt Oligochrome Grease"
    },
    "Include_s__": {
       "message": "Bao gồm"
@@ -1057,8 +1057,8 @@
    "Legacy": {
       "message": "Di sản"
    },
-   "Limited_runtime_host_permissions_might_break_some_AlcoolGrease_features_": {
-      "message": "Giới hạn chạy nền có thể phá vỡ một số tính năng của AlcoolGrease như cập nhật tập lệnh, GM_xmlhttpRequest và các tính năng khác!"
+   "Limited_runtime_host_permissions_might_break_some_Oligochrome Grease_features_": {
+      "message": "Giới hạn chạy nền có thể phá vỡ một số tính năng của Oligochrome Grease như cập nhật tập lệnh, GM_xmlhttpRequest và các tính năng khác!"
    },
    "Line_Case_Insensitive": {
       "message": "Dòng không phân biệt hoa thường"
@@ -1431,8 +1431,8 @@
    "Resources": {
       "message": "Các tài nguyên"
    },
-   "Restart_AlcoolGrease": {
-      "message": "Chạy lại AlcoolGrease"
+   "Restart_Oligochrome Grease": {
+      "message": "Chạy lại Oligochrome Grease"
    },
    "Restore": {
       "message": "Khôi phục"
@@ -1467,8 +1467,8 @@
    "Save_to_disk": {
       "message": "Lưu vào ổ đĩa"
    },
-   "Scan_the_QR_code_to_use_AlcoolGrease_on_your_phone_or_tablet_": {
-      "message": "Quét mã QR để sử dụng AlcoolGrease trên điện thoại hoặc máy tính bảng của bạn."
+   "Scan_the_QR_code_to_use_Oligochrome Grease_on_your_phone_or_tablet_": {
+      "message": "Quét mã QR để sử dụng Oligochrome Grease trên điện thoại hoặc máy tính bảng của bạn."
    },
    "Script_0name0_is_slowing_down_some_page_loads_": {
       "message": "Tập lệnh '$name$' đang làm chậm việc tải trang của bạn",
@@ -1692,29 +1692,29 @@
    "Tags": {
       "message": "Thẻ"
    },
-   "AlcoolGrease_and_script_version": {
-      "message": "AlcoolGrease + phiên bản tập lệnh"
+   "Oligochrome Grease_and_script_version": {
+      "message": "Oligochrome Grease + phiên bản tập lệnh"
    },
-   "AlcoolGrease_has_no_access_to_this_page": {
-      "message": "AlcoolGrease không có quyền truy cập vào trang này"
+   "Oligochrome Grease_has_no_access_to_this_page": {
+      "message": "Oligochrome Grease không có quyền truy cập vào trang này"
    },
-   "AlcoolGrease_has_no_file_access_permission_": {
-      "message": "AlcoolGrease không có quyền truy cập các tệp cục bộ!"
+   "Oligochrome Grease_has_no_file_access_permission_": {
+      "message": "Oligochrome Grease không có quyền truy cập các tệp cục bộ!"
    },
-   "AlcoolGrease_is_available_on_mobile_platforms": {
-      "message": "AlcoolGrease có sẵn trên các nền tảng di động"
+   "Oligochrome Grease_is_available_on_mobile_platforms": {
+      "message": "Oligochrome Grease có sẵn trên các nền tảng di động"
    },
-   "AlcoolGrease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
-      "message": "AlcoolGrease có thể không cung cấp quyền truy cập vào ngữ cảnh không an toàn (unsafeWindow, các hàm và biến của trang) khi tính năng này bị tắt"
+   "Oligochrome Grease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
+      "message": "Oligochrome Grease có thể không cung cấp quyền truy cập vào ngữ cảnh không an toàn (unsafeWindow, các hàm và biến của trang) khi tính năng này bị tắt"
    },
-   "AlcoolGrease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
-      "message": "AlcoolGrease cần phải được khởi động lại để thay đổi này được áp dụng.\n\nBạn có muón tiếp tục không?"
+   "Oligochrome Grease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
+      "message": "Oligochrome Grease cần phải được khởi động lại để thay đổi này được áp dụng.\n\nBạn có muón tiếp tục không?"
    },
-   "AlcoolGrease_version": {
-      "message": "Chỉ phiên bản AlcoolGrease"
+   "Oligochrome Grease_version": {
+      "message": "Chỉ phiên bản Oligochrome Grease"
    },
-   "AlcoolGrease_won_t_inject_into_other_tab_types_anymore_": {
-      "message": "AlcoolGrease sẽ không xen vào các loại thẻ khác nữa!"
+   "Oligochrome Grease_won_t_inject_into_other_tab_types_anymore_": {
+      "message": "Oligochrome Grease sẽ không xen vào các loại thẻ khác nữa!"
    },
    "Templates": {
       "message": "Các bản mẫu"
@@ -1815,8 +1815,8 @@
    "This_is_a_userscript": {
       "message": "Đây là một tập lệnh người dùng được viết bàng JavaScript."
    },
-   "This_option_allows_the_AlcoolGrease_homepage_and_some_script_hosting_pages_to_determine_the_AlcoolGrease_version_and_whether_a_script_is_installed_": {
-      "message": "Tuỳ chọn này cho phép trang chủ AlcoolGrease và một số trang lưu trữ tập lệnh xác định phiên bản AlcoolGrease và một số thông tin tập lệnh cơ bản (đã cài đặt, phiên bản, đã kích hoạt chưa).."
+   "This_option_allows_the_Oligochrome Grease_homepage_and_some_script_hosting_pages_to_determine_the_Oligochrome Grease_version_and_whether_a_script_is_installed_": {
+      "message": "Tuỳ chọn này cho phép trang chủ Oligochrome Grease và một số trang lưu trữ tập lệnh xác định phiên bản Oligochrome Grease và một số thông tin tập lệnh cơ bản (đã cài đặt, phiên bản, đã kích hoạt chưa).."
    },
    "This_script_does_not_provide_any__include_information_": {
       "message": "Tập lệnh này không cung cấp bất kì thông tin @include nào."
@@ -1837,7 +1837,7 @@
       "message": "Tập lệnh nãy bị cho vào danh sách đen!"
    },
    "This_script_stores_data": {
-      "message": "Tập lệnh này lưu dữ liệu vào AlcoolGrease."
+      "message": "Tập lệnh này lưu dữ liệu vào Oligochrome Grease."
    },
    "This_script_was_deleted": {
       "message": "Tập lệnh này đã bị xoá"
@@ -1865,7 +1865,7 @@
       "message": "Tập lệnh này chưa được thực thi"
    },
    "This_script_was_not_executed_yet": {
-      "message": "Tập lệnh này chưa từng được chạy\n\nLý do có thể là: Khi trang được tải...\n1. AlcoolGrease chưa sẵn sàng.\n2. tập lệnh không tồn tại hoặc bị tắt.\n3. URL không khớp (thường xảy ra trong các ứng dụng trang duy nhất, mà thay đổi URL thông qua JavaScript)\n\nKích hoạt và/hoặc tải lại thẻ hoặc sử dụng `@match` và phát hiện thay đổi URL với `window.onurlchange`."
+      "message": "Tập lệnh này chưa từng được chạy\n\nLý do có thể là: Khi trang được tải...\n1. Oligochrome Grease chưa sẵn sàng.\n2. tập lệnh không tồn tại hoặc bị tắt.\n3. URL không khớp (thường xảy ra trong các ứng dụng trang duy nhất, mà thay đổi URL thông qua JavaScript)\n\nKích hoạt và/hoặc tải lại thẻ hoặc sử dụng `@match` và phát hiện thay đổi URL với `window.onurlchange`."
    },
    "This_tag_is_not_part_of_the_system_tag_list_": {
       "message": "Thẻ này không có trong danh sách thẻ hệ thống"
@@ -1887,8 +1887,8 @@
    "This_will_remove_all_scripts_and_reset_all_settings_Ok_": {
       "message": "Bạn có thực sự muốn loại bỏ tất cả tập lệnh và đặt lại tất cả thiết đặt không?"
    },
-   "This_will_restart_AlcoolGrease_Ok_": {
-      "message": "Bạn có thực sự muốn chạy lại AlcoolGrease?"
+   "This_will_restart_Oligochrome Grease_Ok_": {
+      "message": "Bạn có thực sự muốn chạy lại Oligochrome Grease?"
    },
    "Today": {
       "message": "Hôm nay"
@@ -1984,7 +1984,7 @@
       "message": "Cập nhật"
    },
    "Update_Notification": {
-      "message": "Hiện thông báo cập nhật AG"
+      "message": "Hiện thông báo cập nhật OG"
    },
    "Update_URL_": {
       "message": "URL cập nhật"
@@ -2139,13 +2139,13 @@
       "message": "Cập nhật tập lệnh người dùng"
    },
    "You_can_add_your_custom_CSS_rules_here_": {
-      "message": "Bạn có thể thêm các quy tắc CSS của riêng mình cho giao diện người dùng AlcoolGrease tại đây. Trong trường hợp điều này làm hỏng điều gì đó, bạn có thể lấy bố cục mặc định bằng cách thêm ?layout=reset vào đường dẫn trang tuỳ chọn."
+      "message": "Bạn có thể thêm các quy tắc CSS của riêng mình cho giao diện người dùng Oligochrome Grease tại đây. Trong trường hợp điều này làm hỏng điều gì đó, bạn có thể lấy bố cục mặc định bằng cách thêm ?layout=reset vào đường dẫn trang tuỳ chọn."
    },
    "You_can_add_your_custom_linter_config_here_": {
       "message": "Bạn có thể thêm cấu hình linter tuỳ chỉnh của bạn vào đây."
    },
    "Your_language_is_not_supported__Click_here_to_get_intructions_how_to_translate_TM_": {
-      "message": "Ngôn ngữ của bạn không được hỗ trợ à?\nNhấp vào đây để nhận hướng dẫn về cách dịch AlcoolGrease?"
+      "message": "Ngôn ngữ của bạn không được hỗ trợ à?\nNhấp vào đây để nhận hướng dẫn về cách dịch Oligochrome Grease?"
    },
    "Your_whitelist_seems_to_include_executable_files_This_means_your_userscripts_may_download_malware_or_spyware_to_your_harddisk_": {
       "message": "Danh sách trắng của bạn có chứa các tệp thực thi!\nĐiều này nghĩa là các tập lệnh người dùng của bạn có thể tải xuống phần mềm ác ý hoặc phần mềm gián điệp vào ổ cứng của bạn!!"
@@ -2171,28 +2171,28 @@
       "message": "Thay đổi trang web theo ý muốn bằng tập lệnh người dùng"
    },
    "extName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extNameBeta": {
-      "message": "AlcoolGrease BETA"
+      "message": "Oligochrome Grease BETA"
    },
    "extNameClassic": {
-      "message": "AlcoolGrease Classic"
+      "message": "Oligochrome Grease Classic"
    },
    "extNameLegacy": {
-      "message": "AlcoolGrease Legacy"
+      "message": "Oligochrome Grease Legacy"
    },
    "extShortName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extShortNameBeta": {
-      "message": "AG BETA"
+      "message": "OG BETA"
    },
    "extShortNameClassic": {
-      "message": "AG Classic"
+      "message": "OG Classic"
    },
    "extShortNameLegacy": {
-      "message": "AG Legacy"
+      "message": "OG Legacy"
    },
    "fatal_error": {
       "message": "lỗi nghiêm trọng"

@@ -66,7 +66,7 @@
       "message": "Pridať"
    },
    "Add_TM_to_CSP": {
-      "message": "Pridať AlcoolGrease do content security policy (CSP) stránky, ak existuje"
+      "message": "Pridať Oligochrome Grease do content security policy (CSP) stránky, ak existuje"
    },
    "Add_Tag": {
       "message": "Pridať značku"
@@ -102,8 +102,8 @@
    "All_script_settings_will_be_reset_": {
       "message": "Všetky nastavenia skriptu budú resetované!"
    },
-   "Allow_AlcoolGrease_to_collect_anonymous_statistics": {
-      "message": "Povoliť, aby AlcoolGrease zbieral anonymné dáta cez Matomo. Pomôže to vylepšiť AlcoolGrease a zistiť, na čo sa máme zamerať pri vývoji. Ak to nechcete, môžete to zakázať."
+   "Allow_Oligochrome Grease_to_collect_anonymous_statistics": {
+      "message": "Povoliť, aby Oligochrome Grease zbieral anonymné dáta cez Matomo. Pomôže to vylepšiť Oligochrome Grease a zistiť, na čo sa máme zamerať pri vývoji. Ak to nechcete, môžete to zakázať."
    },
    "Allow_headers_to_be_modified_by_scripts": {
       "message": "Povoliť úpravu HTTP hlaviček skriptami"
@@ -139,7 +139,7 @@
       "message": "Pri importe nastala chyba."
    },
    "An_internal_error_occured_Do_you_want_to_visit_the_forum_": {
-      "message": "Nastala interná chyba. Ak táto chyba pretrváva aj po reštarte Chromu, kliknite prosím na OK a nahláste túto chybu na fóre.\n\nChcete navštíviť AlcoolGrease fórum?"
+      "message": "Nastala interná chyba. Ak táto chyba pretrváva aj po reštarte Chromu, kliknite prosím na OK a nahláste túto chybu na fóre.\n\nChcete navštíviť Oligochrome Grease fórum?"
    },
    "Anonymous_statistics": {
       "message": "Anonymné štatistiky"
@@ -157,7 +157,7 @@
       "message": "Použiť aktualizáciu"
    },
    "Are_you_sure_that_you_don_t_want_to_be_notified_of_updates_": {
-      "message": "Po aktualizácii AlcoolGrease sa reštartuje aj Chrome. Môže to prerušiť práve bežiace skripty!\n\nSte si istý, že nechcete byť na aktualizácie upozornený?"
+      "message": "Po aktualizácii Oligochrome Grease sa reštartuje aj Chrome. Môže to prerušiť práve bežiace skripty!\n\nSte si istý, že nechcete byť na aktualizácie upozornený?"
    },
    "Ask_if_unknown": {
       "message": "Opýtať sa ak je neznámy"
@@ -246,10 +246,10 @@
       "message": "Klasický"
    },
    "Click_here_to_allow_TM_to_make_use_of_a_proxy": {
-      "message": "Kliknite sem, aby mohol AlcoolGrease použiť proxy server."
+      "message": "Kliknite sem, aby mohol Oligochrome Grease použiť proxy server."
    },
    "Click_here_to_allow_TM_to_start_downloads": {
-      "message": "Kliknite na OK, aby mohol AlcoolGrease okamžite sťahovať súbory."
+      "message": "Kliknite na OK, aby mohol Oligochrome Grease okamžite sťahovať súbory."
    },
    "Click_here_to_install_it_": {
       "message": "Kliknete sem pre nainštalovanie."
@@ -508,7 +508,7 @@
       "message": "Importované"
    },
    "Include_TM_settings": {
-      "message": "Zahrnúť nastavenia AlcoolGrease"
+      "message": "Zahrnúť nastavenia Oligochrome Grease"
    },
    "Include_s__": {
       "message": "Zahŕňa"
@@ -772,8 +772,8 @@
    "Resources": {
       "message": "Zdroje"
    },
-   "Restart_AlcoolGrease": {
-      "message": "Reštartovať AlcoolGrease"
+   "Restart_Oligochrome Grease": {
+      "message": "Reštartovať Oligochrome Grease"
    },
    "Run_at": {
       "message": "Spustiť pri"
@@ -793,8 +793,8 @@
    "Save_to_disk": {
       "message": "Uložiť na disk"
    },
-   "Scan_the_QR_code_to_use_AlcoolGrease_on_your_phone_or_tablet_": {
-      "message": "Naskenujte QR kód pre použitie AlcoolGrease na vašom telefóne alebo tablete."
+   "Scan_the_QR_code_to_use_Oligochrome Grease_on_your_phone_or_tablet_": {
+      "message": "Naskenujte QR kód pre použitie Oligochrome Grease na vašom telefóne alebo tablete."
    },
    "Script_Blacklist_Source": {
       "message": "Zdroj script blacklistu"
@@ -903,7 +903,7 @@
       "message": "Typ"
    },
    "Synchronize_your_scripts_across_browsers_and_operation_systems": {
-      "message": "Synchronizácia skriptov (AlcoolGrease External Script List Access)"
+      "message": "Synchronizácia skriptov (Oligochrome Grease External Script List Access)"
    },
    "System_Tags": {
       "message": "Systémové značky"
@@ -923,20 +923,20 @@
    "Tags": {
       "message": "Značky"
    },
-   "AlcoolGrease_has_no_file_access_permission_": {
-      "message": "AlcoolGrease nemá oprávnenie pristupovať k lokálnym súborom!"
+   "Oligochrome Grease_has_no_file_access_permission_": {
+      "message": "Oligochrome Grease nemá oprávnenie pristupovať k lokálnym súborom!"
    },
-   "AlcoolGrease_is_available_on_mobile_platforms": {
-      "message": "AlcoolGrease je dostupný aj na mobilných platformách"
+   "Oligochrome Grease_is_available_on_mobile_platforms": {
+      "message": "Oligochrome Grease je dostupný aj na mobilných platformách"
    },
-   "AlcoolGrease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
-      "message": "AlcoolGrease možno nebude môcť pristúpiť k nezabezpečenému obsahu (unsafeWindow, funkcie a premenné stránky), ak je toto zakázané."
+   "Oligochrome Grease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
+      "message": "Oligochrome Grease možno nebude môcť pristúpiť k nezabezpečenému obsahu (unsafeWindow, funkcie a premenné stránky), ak je toto zakázané."
    },
-   "AlcoolGrease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
-      "message": "Ak chcete aplikovať túto zmenu AlcoolGrease sa musí reštartovať.\n\nChceťe pokračovať?"
+   "Oligochrome Grease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
+      "message": "Ak chcete aplikovať túto zmenu Oligochrome Grease sa musí reštartovať.\n\nChceťe pokračovať?"
    },
-   "AlcoolGrease_won_t_inject_into_other_tab_types_anymore_": {
-      "message": "AlcoolGrease už nebude injektovať do iných typov kariet!"
+   "Oligochrome Grease_won_t_inject_into_other_tab_types_anymore_": {
+      "message": "Oligochrome Grease už nebude injektovať do iných typov kariet!"
    },
    "Temporarily_allow": {
       "message": "Povoliť dočasne"
@@ -1014,7 +1014,7 @@
       "message": "Tento skript je na blackliste!"
    },
    "This_script_stores_data": {
-      "message": "Tento skript ukladá dáta v AlcoolGrease."
+      "message": "Tento skript ukladá dáta v Oligochrome Grease."
    },
    "This_tag_is_not_part_of_the_system_tag_list_": {
       "message": "Táto značka nie je súčasťou zoznamu systémových značiek"
@@ -1036,8 +1036,8 @@
    "This_will_remove_all_scripts_and_reset_all_settings_Ok_": {
       "message": "Chcete zmazať všetky skripty a obnoviť všetky nastavenia?"
    },
-   "This_will_restart_AlcoolGrease_Ok_": {
-      "message": "Chcete reštartovať AlcoolGrease?"
+   "This_will_restart_Oligochrome Grease_Ok_": {
+      "message": "Chcete reštartovať Oligochrome Grease?"
    },
    "Toggle_Enable": {
       "message": "Vypnúť / Zapnúť"
@@ -1080,7 +1080,7 @@
       "message": "Aktualizovať"
    },
    "Update_Notification": {
-      "message": "Zobraziť upozornenie na aktualizáciu AlcoolGrease"
+      "message": "Zobraziť upozornenie na aktualizáciu Oligochrome Grease"
    },
    "Update_URL_": {
       "message": "Aktualizačná URL"
@@ -1163,7 +1163,7 @@
       "message": "Aktualizácia skriptu"
    },
    "Your_language_is_not_supported__Click_here_to_get_intructions_how_to_translate_TM_": {
-      "message": "Váš jazyk nie je podporovaný?\nKliknete sem, ak sa chcete dozvedieť, ako preložit AlcoolGrease."
+      "message": "Váš jazyk nie je podporovaný?\nKliknete sem, ak sa chcete dozvedieť, ako preložit Oligochrome Grease."
    },
    "Your_whitelist_seems_to_include_executable_files_This_means_your_userscripts_may_download_malware_or_spyware_to_your_harddisk_": {
       "message": "Zdá sa, že váš whitelist obsahuje spustiteľné súbory!\nTo znamená, že vaše skripty môžu obsahovať malware!"
@@ -1184,28 +1184,28 @@
       "message": "Change the web at will with userscripts"
    },
    "extName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extNameBeta": {
-      "message": "AlcoolGrease BETA"
+      "message": "Oligochrome Grease BETA"
    },
    "extNameClassic": {
-      "message": "AlcoolGrease Classic"
+      "message": "Oligochrome Grease Classic"
    },
    "extNameLegacy": {
-      "message": "AlcoolGrease Legacy"
+      "message": "Oligochrome Grease Legacy"
    },
    "extShortName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extShortNameBeta": {
-      "message": "AG BETA"
+      "message": "OG BETA"
    },
    "extShortNameClassic": {
-      "message": "AG Classic"
+      "message": "OG Classic"
    },
    "extShortNameLegacy": {
-      "message": "AG Legacy"
+      "message": "OG Legacy"
    },
    "fatal_error": {
       "message": "kritická chyba"

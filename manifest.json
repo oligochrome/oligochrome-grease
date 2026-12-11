@@ -67,30 +67,23 @@
     "declarativeNetRequestWithHostAccess",
     "scripting",
     "userScripts",
-    "offscreen",
-    "identity"
+    "offscreen"
   ],
   "short_name": "__MSG_extShortName__",
   "storage": {
     "managed_schema": "schema.json"
   },
   "version": "5.5.0",
-  "author": "Alcoolemia",
-  "oauth2": {
-    "client_id": "YOUR_GOOGLE_OAUTH_CLIENT_ID.apps.googleusercontent.com",
-    "scopes": [
-      "https://www.googleapis.com/auth/drive.appdata"
-    ]
-  },
+  "author": "Oligochrome",
   "web_accessible_resources": [
     {
       "resources": [
-        "ag-installed.html",
-        "ag-changelog.html",
-        "ag-faq.html",
-        "ag-bug.html",
-        "ag-contrib.html",
-        "ag-blacklist.json"
+        "og-installed.html",
+        "og-changelog.html",
+        "og-faq.html",
+        "og-bug.html",
+        "og-contrib.html",
+        "og-blacklist.json"
       ],
       "matches": [
         "<all_urls>"

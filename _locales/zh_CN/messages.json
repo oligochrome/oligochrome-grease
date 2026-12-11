@@ -135,7 +135,7 @@
    "Add_Tag_to_System": {
       "message": "将标签添加到系统列表"
    },
-   "Add_AlcoolGrease_to_the_site_s_content_csp": {
+   "Add_Oligochrome Grease_to_the_site_s_content_csp": {
       "message": "篡改猴加入到 HTML 的内容安全策略（CSP）中"
    },
    "Add_as_0clude0": {
@@ -175,7 +175,7 @@
    "All_tabs": {
       "message": "所有标签"
    },
-   "Allow_AlcoolGrease_to_collect_anonymous_statistics": {
+   "Allow_Oligochrome Grease_to_collect_anonymous_statistics": {
       "message": "允许篡改猴通过自托管的 Matomo 安装收集匿名统计信息。这可以帮助我改进篡改猴和弄清应关注的焦点。如果您不喜欢这种感觉，尽管禁用它。"
    },
    "Allow_communication_with_cooperate_pages": {
@@ -966,7 +966,7 @@
    "Learn_more": {
       "message": "了解更多"
    },
-   "Limited_runtime_host_permissions_might_break_some_AlcoolGrease_features_": {
+   "Limited_runtime_host_permissions_might_break_some_Oligochrome Grease_features_": {
       "message": "在权限受限的执行环境中可能会影响脚本升级、 GM_xmlhttpRequest 以及其他篡改猴功能！"
    },
    "Line_Case_Insensitive": {
@@ -1288,7 +1288,7 @@
    "Resources": {
       "message": "资源"
    },
-   "Restart_AlcoolGrease": {
+   "Restart_Oligochrome Grease": {
       "message": "重启篡改猴"
    },
    "Restore": {
@@ -1321,7 +1321,7 @@
    "Save_to_disk": {
       "message": "保存到磁盘"
    },
-   "Scan_the_QR_code_to_use_AlcoolGrease_on_your_phone_or_tablet_": {
+   "Scan_the_QR_code_to_use_Oligochrome Grease_on_your_phone_or_tablet_": {
       "message": "扫描二维码在您的手机或平板上使用篡改猴"
    },
    "Script_0name0_is_slowing_down_some_page_loads_": {
@@ -1540,28 +1540,28 @@
    "Tags": {
       "message": "标签"
    },
-   "AlcoolGrease_and_script_version": {
+   "Oligochrome Grease_and_script_version": {
       "message": "篡改猴 + 脚本版本"
    },
-   "AlcoolGrease_has_no_access_to_this_page": {
+   "Oligochrome Grease_has_no_access_to_this_page": {
       "message": "篡改猴没有访问此页面的权限"
    },
-   "AlcoolGrease_has_no_file_access_permission_": {
+   "Oligochrome Grease_has_no_file_access_permission_": {
       "message": "篡改猴没有访问本地文件的权限！"
    },
-   "AlcoolGrease_is_available_on_mobile_platforms": {
+   "Oligochrome Grease_is_available_on_mobile_platforms": {
       "message": "篡改猴在移动平台上可用"
    },
-   "AlcoolGrease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
+   "Oligochrome Grease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
       "message": "在此选项被禁用时，篡改猴可能无法提供对不安全上下文的访问（unsafeWindow、页面的函数和变量）。"
    },
-   "AlcoolGrease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
+   "Oligochrome Grease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
       "message": "篡改猴需要重启才能应用此更改。\n\n您要继续吗？"
    },
-   "AlcoolGrease_version": {
+   "Oligochrome Grease_version": {
       "message": "仅篡改猴版本"
    },
-   "AlcoolGrease_won_t_inject_into_other_tab_types_anymore_": {
+   "Oligochrome Grease_won_t_inject_into_other_tab_types_anymore_": {
       "message": "篡改猴将不再注入其他标签类型！"
    },
    "Templates": {
@@ -1645,7 +1645,7 @@
    "This_is_a_userscript": {
       "message": "这是一个使用 Javascript 编写的用户脚本。"
    },
-   "This_option_allows_the_AlcoolGrease_homepage_and_some_script_hosting_pages_to_determine_the_AlcoolGrease_version_and_whether_a_script_is_installed_": {
+   "This_option_allows_the_Oligochrome Grease_homepage_and_some_script_hosting_pages_to_determine_the_Oligochrome Grease_version_and_whether_a_script_is_installed_": {
       "message": "此选项允许篡改猴主页和一些脚本托管页面确定篡改猴版本和一些基本的脚本信息（安装情况、版本、启用状态）。"
    },
    "This_script_does_not_provide_any__include_information_": {
@@ -1714,7 +1714,7 @@
    "This_will_remove_all_scripts_and_reset_all_settings_Ok_": {
       "message": "您真的要删除所有脚本并重置所有设置吗？"
    },
-   "This_will_restart_AlcoolGrease_Ok_": {
+   "This_will_restart_Oligochrome Grease_Ok_": {
       "message": "确定重启篡改猴？"
    },
    "Today": {
@@ -1969,10 +1969,10 @@
       "message": "篡改猴测试版"
    },
    "extNameClassic": {
-      "message": "AlcoolGrease Classic"
+      "message": "Oligochrome Grease Classic"
    },
    "extNameLegacy": {
-      "message": "AlcoolGrease Legacy"
+      "message": "Oligochrome Grease Legacy"
    },
    "extShortName": {
       "message": "篡改猴"
@@ -1981,10 +1981,10 @@
       "message": "篡改猴测试版"
    },
    "extShortNameClassic": {
-      "message": "AG Classic"
+      "message": "OG Classic"
    },
    "extShortNameLegacy": {
-      "message": "AG Legacy"
+      "message": "OG Legacy"
    },
    "fatal_error": {
       "message": "致命错误"

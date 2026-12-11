@@ -210,8 +210,8 @@
    "Add_Tag_to_System": {
       "message": "システムのリストにタグを追加"
    },
-   "Add_AlcoolGrease_to_the_site_s_content_csp": {
-      "message": "AlcoolGrease を HTML の CSP に追加"
+   "Add_Oligochrome Grease_to_the_site_s_content_csp": {
+      "message": "Oligochrome Grease を HTML の CSP に追加"
    },
    "Add_as_0clude0": {
       "message": "$clude$ として追加",
@@ -259,8 +259,8 @@
    "All_tabs": {
       "message": "すべてのタブ"
    },
-   "Allow_AlcoolGrease_to_collect_anonymous_statistics": {
-      "message": "AlcoolGrease が自己ホスト型の Matomo を介して匿名の統計を収集できるようにします。この統計は、作者が AlcoolGrease を改良するのに役立ち、どの部分の開発に集中すべきかの判断材料としても役立ちます。協力したくない場合は無効にしてください。"
+   "Allow_Oligochrome Grease_to_collect_anonymous_statistics": {
+      "message": "Oligochrome Grease が自己ホスト型の Matomo を介して匿名の統計を収集できるようにします。この統計は、作者が Oligochrome Grease を改良するのに役立ち、どの部分の開発に集中すべきかの判断材料としても役立ちます。協力したくない場合は無効にしてください。"
    },
    "Allow_communication_with_cooperate_pages": {
       "message": "協力ページとの通信を許可"
@@ -302,7 +302,7 @@
       "message": "インポート中にエラーが発生しました。"
    },
    "An_internal_error_occured_Do_you_want_to_visit_the_forum_": {
-      "message": "内部エラーが発生しました。この問題点が継続する場合は、OK を押してこの問題点をフォーラムで報告してください。\n\nAlcoolGrease フォーラムに移動しますか?"
+      "message": "内部エラーが発生しました。この問題点が継続する場合は、OK を押してこの問題点をフォーラムで報告してください。\n\nOligochrome Grease フォーラムに移動しますか?"
    },
    "Anonymous_statistics": {
       "message": "匿名の統計"
@@ -346,7 +346,7 @@
       "message": "更新を適用"
    },
    "Are_you_sure_that_you_don_t_want_to_be_notified_of_updates_": {
-      "message": "AlcoolGrease がブラウザーによって更新される際、同時に再起動もされます。残念ですが、これにより実行中のスクリプトが壊れる場合があります!\n\n本当に更新を通知しないように設定しますか?"
+      "message": "Oligochrome Grease がブラウザーによって更新される際、同時に再起動もされます。残念ですが、これにより実行中のスクリプトが壊れる場合があります!\n\n本当に更新を通知しないように設定しますか?"
    },
    "Are_you_unsure_about_what__sandbox_value_to_use_": {
       "description": "A question asked by the service bot",
@@ -489,7 +489,7 @@
       "message": "すべて消去"
    },
    "Click_here_to_allow_TM_to_access_the_following_hosts_0hostlist0": {
-      "message": "AlcoolGrease による以下のホストへのアクセスを許可するため OK を押してください:\n\n$hostlist$",
+      "message": "Oligochrome Grease による以下のホストへのアクセスを許可するため OK を押してください:\n\n$hostlist$",
       "placeholders": {
          "hostlist": {
             "content": "$1"
@@ -497,10 +497,10 @@
       }
    },
    "Click_here_to_allow_TM_to_make_use_of_a_proxy": {
-      "message": "AlcoolGrease によるプロキシの使用を許可するため OK を押してください。"
+      "message": "Oligochrome Grease によるプロキシの使用を許可するため OK を押してください。"
    },
    "Click_here_to_allow_TM_to_start_downloads": {
-      "message": "AlcoolGrease がダウンロードを開始するには OK を押してください。"
+      "message": "Oligochrome Grease がダウンロードを開始するには OK を押してください。"
    },
    "Click_here_to_install_it_": {
       "message": "インストールするにはここをクリックしてください。"
@@ -666,13 +666,13 @@
    "Disabled": {
       "message": "無効"
    },
-   "Do_you_need_help_finding_AlcoolGrease_s_console_output_": {
+   "Do_you_need_help_finding_Oligochrome Grease_s_console_output_": {
       "description": "A question asked by the service bot",
-      "message": "AlcoolGrease のコンソール出力を見つける際にお手伝いが必要ですか?"
+      "message": "Oligochrome Grease のコンソール出力を見つける際にお手伝いが必要ですか?"
    },
-   "Do_you_need_help_installing_new_scripts_to_AlcoolGrease_": {
+   "Do_you_need_help_installing_new_scripts_to_Oligochrome Grease_": {
       "description": "A question asked by the service bot",
-      "message": "AlcoolGrease に新しいスクリプトをインストールする際にお手伝いが必要ですか?"
+      "message": "Oligochrome Grease に新しいスクリプトをインストールする際にお手伝いが必要ですか?"
    },
    "Do_you_need_help_syncing_all_your_installed_scripts_to_another_browser_": {
       "description": "A question asked by the service bot",
@@ -682,9 +682,9 @@
       "description": "A question asked by the service bot",
       "message": "ユーザー スクリプトによって保管された値を表示/編集する際にお手伝いが必要ですか?"
    },
-   "Do_you_need_help_working_with_AlcoolGrease_": {
+   "Do_you_need_help_working_with_Oligochrome Grease_": {
       "description": "A question asked by the service bot",
-      "message": "AlcoolGrease の使い方についてお手伝いが必要ですか?"
+      "message": "Oligochrome Grease の使い方についてお手伝いが必要ですか?"
    },
    "Do_you_really_want_to_store_fixed_code_": {
       "message": "オプション「$option$」が有効です!\n\n修正されたソースを本当に保存しますか?",
@@ -694,9 +694,9 @@
          }
       }
    },
-   "Do_you_want_to_know_how_to_allow_AlcoolGrease_access_to_local_file_URIs_": {
+   "Do_you_want_to_know_how_to_allow_Oligochrome Grease_access_to_local_file_URIs_": {
       "description": "A question asked by the service bot",
-      "message": "AlcoolGrease にローカル ファイルの URI へのアクセスを許可する方法を知りたいですか?"
+      "message": "Oligochrome Grease にローカル ファイルの URI へのアクセスを許可する方法を知りたいですか?"
    },
    "Do_you_want_to_use_an_external_editor_to_edit_your_scripts__nWould_you_like_to_know_how_to_set_this_up_": {
       "description": "A question asked by the service bot",
@@ -1072,7 +1072,7 @@
       }
    },
    "Include_TM_settings": {
-      "message": "AlcoolGrease の設定を含める"
+      "message": "Oligochrome Grease の設定を含める"
    },
    "Include_s__": {
       "message": "include"
@@ -1173,8 +1173,8 @@
    "Legacy": {
       "message": "レガシ"
    },
-   "Limited_runtime_host_permissions_might_break_some_AlcoolGrease_features_": {
-      "message": "実行時ホスト権限を制限すると、スクリプト更新、GM_xmlhttpRequest などのような AlcoolGrease の一部の機能が動作しないおそれがあります!"
+   "Limited_runtime_host_permissions_might_break_some_Oligochrome Grease_features_": {
+      "message": "実行時ホスト権限を制限すると、スクリプト更新、GM_xmlhttpRequest などのような Oligochrome Grease の一部の機能が動作しないおそれがあります!"
    },
    "Line_Case_Insensitive": {
       "message": "行 (大文字小文字区別なし)"
@@ -1557,8 +1557,8 @@
    "Resources": {
       "message": "リソース"
    },
-   "Restart_AlcoolGrease": {
-      "message": "AlcoolGrease を再起動"
+   "Restart_Oligochrome Grease": {
+      "message": "Oligochrome Grease を再起動"
    },
    "Restore": {
       "message": "復元"
@@ -1593,8 +1593,8 @@
    "Save_to_disk": {
       "message": "ディスクに保存"
    },
-   "Scan_the_QR_code_to_use_AlcoolGrease_on_your_phone_or_tablet_": {
-      "message": "QR コードをスキャンして、スマートフォンやタブレットで AlcoolGrease を使用"
+   "Scan_the_QR_code_to_use_Oligochrome Grease_on_your_phone_or_tablet_": {
+      "message": "QR コードをスキャンして、スマートフォンやタブレットで Oligochrome Grease を使用"
    },
    "Script_0name0_is_slowing_down_some_page_loads_": {
       "message": "ユーザー スクリプト '$name$' がページの読み込みを低速化させています",
@@ -1831,29 +1831,29 @@
       "description": "Name of the service bot",
       "message": "Tam"
    },
-   "AlcoolGrease_and_script_version": {
-      "message": "AlcoolGrease + スクリプトのバージョン"
+   "Oligochrome Grease_and_script_version": {
+      "message": "Oligochrome Grease + スクリプトのバージョン"
    },
-   "AlcoolGrease_has_no_access_to_this_page": {
-      "message": "AlcoolGrease はこのページへのアクセス権なし"
+   "Oligochrome Grease_has_no_access_to_this_page": {
+      "message": "Oligochrome Grease はこのページへのアクセス権なし"
    },
-   "AlcoolGrease_has_no_file_access_permission_": {
-      "message": "AlcoolGrease にローカル ファイルへのアクセス権なし"
+   "Oligochrome Grease_has_no_file_access_permission_": {
+      "message": "Oligochrome Grease にローカル ファイルへのアクセス権なし"
    },
-   "AlcoolGrease_is_available_on_mobile_platforms": {
-      "message": "AlcoolGrease はモバイル プラットフォームで利用可能です"
+   "Oligochrome Grease_is_available_on_mobile_platforms": {
+      "message": "Oligochrome Grease はモバイル プラットフォームで利用可能です"
    },
-   "AlcoolGrease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
-      "message": "無効にすると、安全ではない場合 (unsafeWindow、ページの関数や変数) へのアクセスを AlcoolGrease が提供できなくなります。"
+   "Oligochrome Grease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
+      "message": "無効にすると、安全ではない場合 (unsafeWindow、ページの関数や変数) へのアクセスを Oligochrome Grease が提供できなくなります。"
    },
-   "AlcoolGrease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
-      "message": "この変更を適用するには、AlcoolGrease を再起動する必要があります。\n\n続行しますか?"
+   "Oligochrome Grease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
+      "message": "この変更を適用するには、Oligochrome Grease を再起動する必要があります。\n\n続行しますか?"
    },
-   "AlcoolGrease_version": {
-      "message": "AlcoolGreaseのバージョンのみ"
+   "Oligochrome Grease_version": {
+      "message": "Oligochrome Greaseのバージョンのみ"
    },
-   "AlcoolGrease_won_t_inject_into_other_tab_types_anymore_": {
-      "message": "今後、AlcoolGrease は他の種類のタブには注入されません!"
+   "Oligochrome Grease_won_t_inject_into_other_tab_types_anymore_": {
+      "message": "今後、Oligochrome Grease は他の種類のタブには注入されません!"
    },
    "Templates": {
       "message": "テンプレート"
@@ -1954,8 +1954,8 @@
    "This_is_a_userscript": {
       "message": "これは JavaScript で書かれたユーザー スクリプトです"
    },
-   "This_option_allows_the_AlcoolGrease_homepage_and_some_script_hosting_pages_to_determine_the_AlcoolGrease_version_and_whether_a_script_is_installed_": {
-      "message": "このオプションを使用すると、AlcoolGrease のホームページといくつかのスクリプト配布ページで、AlcoolGrease のバージョンと基本的なスクリプトの情報を取得できます (インストール済み、バージョン、有効/無効)。"
+   "This_option_allows_the_Oligochrome Grease_homepage_and_some_script_hosting_pages_to_determine_the_Oligochrome Grease_version_and_whether_a_script_is_installed_": {
+      "message": "このオプションを使用すると、Oligochrome Grease のホームページといくつかのスクリプト配布ページで、Oligochrome Grease のバージョンと基本的なスクリプトの情報を取得できます (インストール済み、バージョン、有効/無効)。"
    },
    "This_script_does_not_provide_any__include_information_": {
       "message": "このスクリプトは @include 情報を何も提供しません。"
@@ -1976,7 +1976,7 @@
       "message": "このスクリプトはブラックリストに入っています!"
    },
    "This_script_stores_data": {
-      "message": "このスクリプトは AlcoolGrease にデータを保存します。"
+      "message": "このスクリプトは Oligochrome Grease にデータを保存します。"
    },
    "This_script_was_deleted": {
       "message": "このスクリプトは削除されました"
@@ -2004,7 +2004,7 @@
       "message": "このスクリプトは実行されませんでした"
    },
    "This_script_was_not_executed_yet": {
-      "message": "このスクリプトはまだ実行されていません\n\n可能な理由: ページが読み込まれたとき... \n1. AlcoolGrease が準備できていない。\n2. スクリプトが存在しないか無効化されている。\n3. URL が一致しない (URL が JavaScript によって変更されるシングルページ アプリケーションで一般的)\n\n有効化して/またはタブを再読み込みするか、より一般的な `@match` を使用して `window.onurlchange` で URL の変更を検出してください。"
+      "message": "このスクリプトはまだ実行されていません\n\n可能な理由: ページが読み込まれたとき... \n1. Oligochrome Grease が準備できていない。\n2. スクリプトが存在しないか無効化されている。\n3. URL が一致しない (URL が JavaScript によって変更されるシングルページ アプリケーションで一般的)\n\n有効化して/またはタブを再読み込みするか、より一般的な `@match` を使用して `window.onurlchange` で URL の変更を検出してください。"
    },
    "This_tag_is_not_part_of_the_system_tag_list_": {
       "message": "このタグはシステム タグのリストに含まれていません"
@@ -2026,8 +2026,8 @@
    "This_will_remove_all_scripts_and_reset_all_settings_Ok_": {
       "message": "本当にすべてのスクリプトを削除しすべての設定も初期化しますか?"
    },
-   "This_will_restart_AlcoolGrease_Ok_": {
-      "message": "本当に AlcoolGrease を再起動しますか?"
+   "This_will_restart_Oligochrome Grease_Ok_": {
+      "message": "本当に Oligochrome Grease を再起動しますか?"
    },
    "Today": {
       "message": "今日"
@@ -2305,13 +2305,13 @@
       "message": "ユーザー スクリプトの更新"
    },
    "You_can_add_your_custom_CSS_rules_here_": {
-      "message": "AlcoolGrease UI 用の 独自 CSS ルールをここに追加できます。表示が崩れた場合は、オプション ページの URL に「?layout=reset」を追加することで、デフォルトのレイアウトに戻せます。"
+      "message": "Oligochrome Grease UI 用の 独自 CSS ルールをここに追加できます。表示が崩れた場合は、オプション ページの URL に「?layout=reset」を追加することで、デフォルトのレイアウトに戻せます。"
    },
    "You_can_add_your_custom_linter_config_here_": {
       "message": "ここに構文解析のカスタム設定を追加できます。"
    },
    "Your_language_is_not_supported__Click_here_to_get_intructions_how_to_translate_TM_": {
-      "message": "あなたの言語には未対応ですか?\nAlcoolGrease を翻訳する手順についてはこちらをクリックしてください。"
+      "message": "あなたの言語には未対応ですか?\nOligochrome Grease を翻訳する手順についてはこちらをクリックしてください。"
    },
    "Your_whitelist_seems_to_include_executable_files_This_means_your_userscripts_may_download_malware_or_spyware_to_your_harddisk_": {
       "message": "ホワイトリストが実行可能ファイルを含んでいるようです!\nこれは、ユーザー スクリプトがマルウェアやスパイウェアをダウンロードできてしまうことを意味します!!"
@@ -2332,28 +2332,28 @@
       "message": "ユーザー スクリプトでウェブを書き換える"
    },
    "extName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extNameBeta": {
-      "message": "AlcoolGrease ベータ版"
+      "message": "Oligochrome Grease ベータ版"
    },
    "extNameClassic": {
-      "message": "AlcoolGrease クラシック"
+      "message": "Oligochrome Grease クラシック"
    },
    "extNameLegacy": {
-      "message": "AlcoolGrease レガシ"
+      "message": "Oligochrome Grease レガシ"
    },
    "extShortName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extShortNameBeta": {
-      "message": "AG ベータ"
+      "message": "OG ベータ"
    },
    "extShortNameClassic": {
-      "message": "AG クラシック"
+      "message": "OG クラシック"
    },
    "extShortNameLegacy": {
-      "message": "AG レガシ"
+      "message": "OG レガシ"
    },
    "fatal_error": {
       "message": "致命的なエラー"

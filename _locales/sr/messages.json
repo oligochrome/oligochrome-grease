@@ -85,7 +85,7 @@
       "message": "Dodaj Sekciju Ispod"
    },
    "Add_TM_to_CSP": {
-      "message": "Dodaj AlcoolGrease u sigurnosne polise sadržaja sajta (CSP) ako jedna već ne postoji"
+      "message": "Dodaj Oligochrome Grease u sigurnosne polise sadržaja sajta (CSP) ako jedna već ne postoji"
    },
    "Add_Tag": {
       "message": "Dodaj oznaku"
@@ -124,8 +124,8 @@
    "All_script_settings_will_be_reset_": {
       "message": "Sva podešavanja će biti resetovana (vraćena na fabrička podešavanja)!"
    },
-   "Allow_AlcoolGrease_to_collect_anonymous_statistics": {
-      "message": "Dozvoli AlcoolGrease-u da prikuplja anonimnu statistiku putem Matomo instalacije koju sami hostiraju. Pomaže nam da poboljšamo AlcoolGrease i utvrdimo na šta treba obratiti pažnju. Možete omogućiti ovo ukoliko vam se nesvidja."
+   "Allow_Oligochrome Grease_to_collect_anonymous_statistics": {
+      "message": "Dozvoli Oligochrome Grease-u da prikuplja anonimnu statistiku putem Matomo instalacije koju sami hostiraju. Pomaže nam da poboljšamo Oligochrome Grease i utvrdimo na šta treba obratiti pažnju. Možete omogućiti ovo ukoliko vam se nesvidja."
    },
    "Allow_communication_with_cooperate_pages": {
       "message": "Dozvoli komunikaciju sa stranicama koje saradjuju"
@@ -164,7 +164,7 @@
       "message": "Došlo je do greške prilikom priključivanja (uvoza)."
    },
    "An_internal_error_occured_Do_you_want_to_visit_the_forum_": {
-      "message": "Došlo je do interne greške. Ako se ovaj problem opet javi nakon restarta pretraživača, molimo vas da pritisnite OK i prijavite problem na forumu.\n\n Da li želite da posetite AlcoolGrease forum?"
+      "message": "Došlo je do interne greške. Ako se ovaj problem opet javi nakon restarta pretraživača, molimo vas da pritisnite OK i prijavite problem na forumu.\n\n Da li želite da posetite Oligochrome Grease forum?"
    },
    "Anonymous_statistics": {
       "message": "Anonimna statistika"
@@ -182,7 +182,7 @@
       "message": "Primeni ažuriranje"
    },
    "Are_you_sure_that_you_don_t_want_to_be_notified_of_updates_": {
-      "message": "Kada je AlcoolGrease ažuriran od strane pretravača istovremeno je restartovan. Nažalost ovo može obustaviti trenutno pokrenute skripte!\n\nDa li ste sigurni da ne želite da budete obavešteni kada su dostupna ažuriranja?"
+      "message": "Kada je Oligochrome Grease ažuriran od strane pretravača istovremeno je restartovan. Nažalost ovo može obustaviti trenutno pokrenute skripte!\n\nDa li ste sigurni da ne želite da budete obavešteni kada su dostupna ažuriranja?"
    },
    "Ask_if_unknown": {
       "message": "Pitaj kada je nepoznat"
@@ -298,10 +298,10 @@
       "message": "Izbriši Sve"
    },
    "Click_here_to_allow_TM_to_make_use_of_a_proxy": {
-      "message": "Pritisni OK ako želiš da dozvoliš AlcoolGrease-u korišćenje proxy-a."
+      "message": "Pritisni OK ako želiš da dozvoliš Oligochrome Grease-u korišćenje proxy-a."
    },
    "Click_here_to_allow_TM_to_start_downloads": {
-      "message": "Pritisni OK ako želiš da dozvoliš AlcoolGrease-u da automatski pokreće preuzimanja."
+      "message": "Pritisni OK ako želiš da dozvoliš Oligochrome Grease-u da automatski pokreće preuzimanja."
    },
    "Click_here_to_install_it_": {
       "message": "Klikni ovde za instalaciju."
@@ -664,7 +664,7 @@
       "message": "Uvezeni"
    },
    "Include_TM_settings": {
-      "message": "Obuhvati AlcoolGrease podešavanja"
+      "message": "Obuhvati Oligochrome Grease podešavanja"
    },
    "Include_s__": {
       "message": "Uključeni"
@@ -1018,8 +1018,8 @@
    "Resources": {
       "message": "Resursi"
    },
-   "Restart_AlcoolGrease": {
-      "message": "Restartuj AlcoolGrease"
+   "Restart_Oligochrome Grease": {
+      "message": "Restartuj Oligochrome Grease"
    },
    "Run_at": {
       "message": "Pokreni u"
@@ -1039,8 +1039,8 @@
    "Save_to_disk": {
       "message": "Sačuvaj na disk-u"
    },
-   "Scan_the_QR_code_to_use_AlcoolGrease_on_your_phone_or_tablet_": {
-      "message": "Skenirajte QR kod da koristite AlcoolGrease na vašem telefonu ili tabletu."
+   "Scan_the_QR_code_to_use_Oligochrome Grease_on_your_phone_or_tablet_": {
+      "message": "Skenirajte QR kod da koristite Oligochrome Grease na vašem telefonu ili tabletu."
    },
    "Script_0name0_is_slowing_down_some_page_loads_": {
       "message": "Skripta '$name$' vam usporava učitavanje stranice",
@@ -1211,7 +1211,7 @@
       "message": "Sinhronizacija je pokrenuta"
    },
    "Synchronize_your_scripts_across_browsers_and_operation_systems": {
-      "message": "Sinhronizacija skripte (AlcoolGrease Eksterna Pristupna Lista)"
+      "message": "Sinhronizacija skripte (Oligochrome Grease Eksterna Pristupna Lista)"
    },
    "System_Tags": {
       "message": "Sistemske oznake"
@@ -1231,26 +1231,26 @@
    "Tags": {
       "message": "Oznake"
    },
-   "AlcoolGrease_and_script_version": {
-      "message": "AlcoolGrease + skripta verzija"
+   "Oligochrome Grease_and_script_version": {
+      "message": "Oligochrome Grease + skripta verzija"
    },
-   "AlcoolGrease_has_no_file_access_permission_": {
-      "message": "AlcoolGrease nema dozvolu da pristupi lokalnim fajlovima!"
+   "Oligochrome Grease_has_no_file_access_permission_": {
+      "message": "Oligochrome Grease nema dozvolu da pristupi lokalnim fajlovima!"
    },
-   "AlcoolGrease_is_available_on_mobile_platforms": {
-      "message": "AlcoolGrease je dostupan i na mobilnim platformama"
+   "Oligochrome Grease_is_available_on_mobile_platforms": {
+      "message": "Oligochrome Grease je dostupan i na mobilnim platformama"
    },
-   "AlcoolGrease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
-      "message": "AlcoolGrease možda nije u mogućnosti da dozvoli pristup nesigurnom kontekstu (nesigurni prozori, funkcije i promenljive stranice) kada je ovo onemogućeno."
+   "Oligochrome Grease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
+      "message": "Oligochrome Grease možda nije u mogućnosti da dozvoli pristup nesigurnom kontekstu (nesigurni prozori, funkcije i promenljive stranice) kada je ovo onemogućeno."
    },
-   "AlcoolGrease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
-      "message": "AlcoolGrease mora biti restartovan da bi promene bile primenjene.\n\nDa li želite da nastavite?"
+   "Oligochrome Grease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
+      "message": "Oligochrome Grease mora biti restartovan da bi promene bile primenjene.\n\nDa li želite da nastavite?"
    },
-   "AlcoolGrease_version": {
-      "message": "AlcoolGrease samo verzija"
+   "Oligochrome Grease_version": {
+      "message": "Oligochrome Grease samo verzija"
    },
-   "AlcoolGrease_won_t_inject_into_other_tab_types_anymore_": {
-      "message": "AlcoolGrease više neće ubacivati u druge tipove tabova (prozora)"
+   "Oligochrome Grease_won_t_inject_into_other_tab_types_anymore_": {
+      "message": "Oligochrome Grease više neće ubacivati u druge tipove tabova (prozora)"
    },
    "Templates": {
       "message": "Obrazac"
@@ -1327,8 +1327,8 @@
    "This_is_a_userscript": {
       "message": "Ova userscript-a je pisana u Javascript-u"
    },
-   "This_option_allows_the_AlcoolGrease_homepage_and_some_script_hosting_pages_to_determine_the_AlcoolGrease_version_and_whether_a_script_is_installed_": {
-      "message": "Ova opcija omogućava AlcoolGrease početnoj stranici i nekim skriptama da utvrde AlcoolGrease-ovu verziju i neke osnovne informacije o skripti (instalirane, verzija, uključena)."
+   "This_option_allows_the_Oligochrome Grease_homepage_and_some_script_hosting_pages_to_determine_the_Oligochrome Grease_version_and_whether_a_script_is_installed_": {
+      "message": "Ova opcija omogućava Oligochrome Grease početnoj stranici i nekim skriptama da utvrde Oligochrome Grease-ovu verziju i neke osnovne informacije o skripti (instalirane, verzija, uključena)."
    },
    "This_script_does_not_provide_any__include_information_": {
       "message": "Ova skripta ne obezbedjuje nikakve @include informacije."
@@ -1343,7 +1343,7 @@
       "message": "Ova skripta je zabranjena (dodata u listu nedozvoljenih)!"
    },
    "This_script_stores_data": {
-      "message": "Ova skripta čuva podatke u AlcoolGrease-u."
+      "message": "Ova skripta čuva podatke u Oligochrome Grease-u."
    },
    "This_script_was_deleted": {
       "message": "Ova skripta je izbrisana"
@@ -1360,7 +1360,7 @@
       "message": "Ova skripta nije pokrenuta"
    },
    "This_script_was_not_executed_yet": {
-      "message": "Ova skripta nije nikad bila pokrenuta\n\nMogući razlozi: Kada je stranica učitana... \n1. AlcoolGrease nije bio spreman.\n2. skripta nije postojala ili je bila onemogućena.\n3. URL nije odgovarao (uobičajeno kod jednostraničnih aplikacija, koje menjaju URL putem JavaScript-a)\n\nOmogućite i/ili ponovo učitajte tab ili koristite opšti `@match` i detektujte promene URL-a sa `window.onurlchange`."
+      "message": "Ova skripta nije nikad bila pokrenuta\n\nMogući razlozi: Kada je stranica učitana... \n1. Oligochrome Grease nije bio spreman.\n2. skripta nije postojala ili je bila onemogućena.\n3. URL nije odgovarao (uobičajeno kod jednostraničnih aplikacija, koje menjaju URL putem JavaScript-a)\n\nOmogućite i/ili ponovo učitajte tab ili koristite opšti `@match` i detektujte promene URL-a sa `window.onurlchange`."
    },
    "This_tag_is_not_part_of_the_system_tag_list_": {
       "message": "Ova oznaka nije deo sistemske liste oznaka"
@@ -1382,8 +1382,8 @@
    "This_will_remove_all_scripts_and_reset_all_settings_Ok_": {
       "message": "Da li želite da odstranite sve skripte i resetujete sva podešavanja?"
    },
-   "This_will_restart_AlcoolGrease_Ok_": {
-      "message": "Da li sigurno želite da restartujete AlcoolGrease?"
+   "This_will_restart_Oligochrome Grease_Ok_": {
+      "message": "Da li sigurno želite da restartujete Oligochrome Grease?"
    },
    "Today": {
       "message": "Danas"
@@ -1456,7 +1456,7 @@
       "message": "Unapredjenje"
    },
    "Update_Notification": {
-      "message": "Prikaži AG obaveštenje ažuriranja"
+      "message": "Prikaži OG obaveštenje ažuriranja"
    },
    "Update_URL_": {
       "message": "URL Ažuriranja"
@@ -1563,10 +1563,10 @@
       "message": "UserScript nadogradnja"
    },
    "You_can_add_your_custom_CSS_rules_here_": {
-      "message": "Možete dodati vaša CSS pravila za AlcoolGrease UI (korisnički interfejs) ovde. U slučaju da nešto ne radi kako treba možete vratiti na uobičajen raspored dodajući ?layout=reset u opcije stranice URL-a."
+      "message": "Možete dodati vaša CSS pravila za Oligochrome Grease UI (korisnički interfejs) ovde. U slučaju da nešto ne radi kako treba možete vratiti na uobičajen raspored dodajući ?layout=reset u opcije stranice URL-a."
    },
    "Your_language_is_not_supported__Click_here_to_get_intructions_how_to_translate_TM_": {
-      "message": "Vaš jezik nije podržan?\nKliknite ovde da dobijete instrukcije kako da prevedete AlcoolGrease?"
+      "message": "Vaš jezik nije podržan?\nKliknite ovde da dobijete instrukcije kako da prevedete Oligochrome Grease?"
    },
    "Your_whitelist_seems_to_include_executable_files_This_means_your_userscripts_may_download_malware_or_spyware_to_your_harddisk_": {
       "message": "Vaša lista(dozvoljenjih) izhleda da ima fajlova koji se mogu izvršiti.\nOvo znači da vaše userscript-e možda skinu virus ili zlonamerni program na vaš hard-disk!!"
@@ -1587,28 +1587,28 @@
       "message": "Change the web at will with userscripts"
    },
    "extName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extNameBeta": {
-      "message": "AlcoolGrease BETA"
+      "message": "Oligochrome Grease BETA"
    },
    "extNameClassic": {
-      "message": "AlcoolGrease Classic"
+      "message": "Oligochrome Grease Classic"
    },
    "extNameLegacy": {
-      "message": "AlcoolGrease Legacy"
+      "message": "Oligochrome Grease Legacy"
    },
    "extShortName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extShortNameBeta": {
-      "message": "AG BETA"
+      "message": "OG BETA"
    },
    "extShortNameClassic": {
-      "message": "AG Classic"
+      "message": "OG Classic"
    },
    "extShortNameLegacy": {
-      "message": "AG Legacy"
+      "message": "OG Legacy"
    },
    "fatal_error": {
       "message": "fatalna greška"

@@ -40,7 +40,7 @@
       "message": "Tambah"
    },
    "Add_TM_to_CSP": {
-      "message": "Tambahkan AlcoolGrease dengan kebijakan keamanan konten situs (CSP) jika ada"
+      "message": "Tambahkan Oligochrome Grease dengan kebijakan keamanan konten situs (CSP) jika ada"
    },
    "Add_Tag": {
       "message": "Tambah Tag"
@@ -108,7 +108,7 @@
       "message": "Terapkan pembaruan"
    },
    "Are_you_sure_that_you_don_t_want_to_be_notified_of_updates_": {
-      "message": "Ketika AlcoolGrease diperbarui oleh peramban Anda itu juga dimulai ulang. Sayangnya ini mungkin dapat menganggu skrip! \n\nJadi, apakah Anda yakin bahwa Anda tidak ingin mendapat notifikasi pembaruan?"
+      "message": "Ketika Oligochrome Grease diperbarui oleh peramban Anda itu juga dimulai ulang. Sayangnya ini mungkin dapat menganggu skrip! \n\nJadi, apakah Anda yakin bahwa Anda tidak ingin mendapat notifikasi pembaruan?"
    },
    "Ask_if_unknown": {
       "message": "Tanya jika tak diketahui"
@@ -170,10 +170,10 @@
       "message": "Interval Pemeriksaan"
    },
    "Click_here_to_allow_TM_to_make_use_of_a_proxy": {
-      "message": "Klik OKE untuk mengizinkan AlcoolGrease menggunakan proxy."
+      "message": "Klik OKE untuk mengizinkan Oligochrome Grease menggunakan proxy."
    },
    "Click_here_to_allow_TM_to_start_downloads": {
-      "message": "Klik OKE untuk mengizinkan AlcoolGrease memulai unduh instan."
+      "message": "Klik OKE untuk mengizinkan Oligochrome Grease memulai unduh instan."
    },
    "Click_here_to_see_the_recent_changes": {
       "message": "Klik di sini untuk melihat perubahan terbaru"
@@ -363,7 +363,7 @@
       "message": "Impor"
    },
    "Include_TM_settings": {
-      "message": "Termasuk pengaturan AlcoolGrease"
+      "message": "Termasuk pengaturan Oligochrome Grease"
    },
    "Include_script_storage": {
       "message": "Termasuk penyimpanan skrip"
@@ -546,8 +546,8 @@
    "Requires": {
       "message": "Membutuhkan"
    },
-   "Restart_AlcoolGrease": {
-      "message": "Jalankan ulang AlcoolGrease"
+   "Restart_Oligochrome Grease": {
+      "message": "Jalankan ulang Oligochrome Grease"
    },
    "Run_at": {
       "message": "Jalankan pada"
@@ -558,8 +558,8 @@
    "Save": {
       "message": "Simpan"
    },
-   "Scan_the_QR_code_to_use_AlcoolGrease_on_your_phone_or_tablet_": {
-      "message": "Pindai kode QR untuk menggunakan AlcoolGrease di ponsel atau tablet Anda."
+   "Scan_the_QR_code_to_use_Oligochrome Grease_on_your_phone_or_tablet_": {
+      "message": "Pindai kode QR untuk menggunakan Oligochrome Grease di ponsel atau tablet Anda."
    },
    "Script_Blacklist_Source": {
       "message": "Sumber Daftar-Hitam skrip"
@@ -634,14 +634,14 @@
    "Tags": {
       "message": "Tag"
    },
-   "AlcoolGrease_is_available_on_mobile_platforms": {
-      "message": "AlcoolGrease tersedia di platform seluler"
+   "Oligochrome Grease_is_available_on_mobile_platforms": {
+      "message": "Oligochrome Grease tersedia di platform seluler"
    },
-   "AlcoolGrease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
-      "message": "AlcoolGrease perlu mulai kembali untuk menyimpan perubahan.\n\nLanjutkan?"
+   "Oligochrome Grease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
+      "message": "Oligochrome Grease perlu mulai kembali untuk menyimpan perubahan.\n\nLanjutkan?"
    },
-   "AlcoolGrease_won_t_inject_into_other_tab_types_anymore_": {
-      "message": "AlcoolGrease tidak akan menyuntikkan lagi pada jenis tab lain!"
+   "Oligochrome Grease_won_t_inject_into_other_tab_types_anymore_": {
+      "message": "Oligochrome Grease tidak akan menyuntikkan lagi pada jenis tab lain!"
    },
    "Temporarily_allow": {
       "message": "Izinkan sementara"
@@ -702,7 +702,7 @@
       "message": "Skrip ini memiliki akses internet penuh."
    },
    "This_script_stores_data": {
-      "message": "Skrip ini menyimpan data ke AlcoolGrease."
+      "message": "Skrip ini menyimpan data ke Oligochrome Grease."
    },
    "This_tag_is_not_part_of_the_system_tag_list_": {
       "message": "Tag ini tidak ada dalam daftar tag sistem"
@@ -748,7 +748,7 @@
       "message": "Perbarui"
    },
    "Update_Notification": {
-      "message": "Tampilkan pembaruan AG pemberitahuan"
+      "message": "Tampilkan pembaruan OG pemberitahuan"
    },
    "Updated_to__0version0": {
       "message": "Diperbaharui ke: $version$",
@@ -792,10 +792,10 @@
       "message": "Pembaruan skrip pengguna"
    },
    "You_can_add_your_custom_CSS_rules_here_": {
-      "message": "Anda dapat menambahkan aturan CSS Anda sendiri untuk AlcoolGrease UI di sini. Dalam hal ini Anda dapat memecahkan sesuatu dengan menambahkan ?layout=reset ke halaman pilihan URL."
+      "message": "Anda dapat menambahkan aturan CSS Anda sendiri untuk Oligochrome Grease UI di sini. Dalam hal ini Anda dapat memecahkan sesuatu dengan menambahkan ?layout=reset ke halaman pilihan URL."
    },
    "Your_language_is_not_supported__Click_here_to_get_intructions_how_to_translate_TM_": {
-      "message": "Bahasamu tidak didukung?\nCoba klik disini untuk mendapat instruksi cara menerjemahkan AlcoolGrease?\n\nYour language is not supported?\nClick here to get instructions how to translate AlcoolGrease?"
+      "message": "Bahasamu tidak didukung?\nCoba klik disini untuk mendapat instruksi cara menerjemahkan Oligochrome Grease?\n\nYour language is not supported?\nClick here to get instructions how to translate Oligochrome Grease?"
    },
    "Your_whitelist_seems_to_include_executable_files_This_means_your_userscripts_may_download_malware_or_spyware_to_your_harddisk_": {
       "message": "Daftar putih Anda tampaknya menyertakan berkas executable!\nIni berarti skrip pengguna Anda dapat mengunduh perangkat berbahaya atu merusak ke cakram keras Anda!!"
@@ -810,28 +810,28 @@
       "message": "Change the web at will with userscripts"
    },
    "extName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extNameBeta": {
-      "message": "AlcoolGrease BETA"
+      "message": "Oligochrome Grease BETA"
    },
    "extNameClassic": {
-      "message": "AlcoolGrease Classic"
+      "message": "Oligochrome Grease Classic"
    },
    "extNameLegacy": {
-      "message": "AlcoolGrease Legacy"
+      "message": "Oligochrome Grease Legacy"
    },
    "extShortName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extShortNameBeta": {
-      "message": "AG BETA"
+      "message": "OG BETA"
    },
    "extShortNameClassic": {
-      "message": "AG Classic"
+      "message": "OG Classic"
    },
    "extShortNameLegacy": {
-      "message": "AG Legacy"
+      "message": "OG Legacy"
    },
    "fatal_error": {
       "message": "kesalahan fatal"

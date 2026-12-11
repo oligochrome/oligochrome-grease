@@ -135,8 +135,8 @@
    "Add_Tag_to_System": {
       "message": "Etiketi sistem listesine ekle"
    },
-   "Add_AlcoolGrease_to_the_site_s_content_csp": {
-      "message": "HTML'in CSP'sine AlcoolGrease'i ekle"
+   "Add_Oligochrome Grease_to_the_site_s_content_csp": {
+      "message": "HTML'in CSP'sine Oligochrome Grease'i ekle"
    },
    "Add_as_0clude0": {
       "message": "$clude$ ekle",
@@ -175,8 +175,8 @@
    "All_tabs": {
       "message": "Tüm sekmeler"
    },
-   "Allow_AlcoolGrease_to_collect_anonymous_statistics": {
-      "message": "AlcoolGrease'in kendi barındırdığı bir Matomo sunucusu aracılığıyla anonim veri toplamasına izin verin. Bu sayede AlcoolGrease'i geliştirmeme ve hangi kriterlere odaklanmam gerektiğini belirlememe yardımcı olabilirsiniz. İstemiyorsanız bunu devre dışı bırakmanız yeterlidir."
+   "Allow_Oligochrome Grease_to_collect_anonymous_statistics": {
+      "message": "Oligochrome Grease'in kendi barındırdığı bir Matomo sunucusu aracılığıyla anonim veri toplamasına izin verin. Bu sayede Oligochrome Grease'i geliştirmeme ve hangi kriterlere odaklanmam gerektiğini belirlememe yardımcı olabilirsiniz. İstemiyorsanız bunu devre dışı bırakmanız yeterlidir."
    },
    "Allow_communication_with_cooperate_pages": {
       "message": "İşbirliği sayfalarıyla iletişim kurmaya izin ver"
@@ -218,7 +218,7 @@
       "message": "İçe aktarma sırasında bir hata oluştu."
    },
    "An_internal_error_occured_Do_you_want_to_visit_the_forum_": {
-      "message": "Bir iç hata oluştu. Tarayıcıyı yeniden başlattıktan sonra bile bu sorun devam ediyorsa lütfen Tamam düğmesine basın ve bu sorunu forumda bildirin.\n\nAlcoolGrease forumunu ziyaret etmek istiyor musunuz?"
+      "message": "Bir iç hata oluştu. Tarayıcıyı yeniden başlattıktan sonra bile bu sorun devam ediyorsa lütfen Tamam düğmesine basın ve bu sorunu forumda bildirin.\n\nOligochrome Grease forumunu ziyaret etmek istiyor musunuz?"
    },
    "Anonymous_statistics": {
       "message": "Anonim istatistikler"
@@ -262,7 +262,7 @@
       "message": "Yeni betiği uygula"
    },
    "Are_you_sure_that_you_don_t_want_to_be_notified_of_updates_": {
-      "message": "AlcoolGrease tarayıcınız tarafından güncellendiğinde yeniden başlatılır. Maalesef bu, şu anda çalışan betikleri bozabilir!\n\nDiğer güncellemelerden haberdar edilmek istemediğinizden emin misiniz?"
+      "message": "Oligochrome Grease tarayıcınız tarafından güncellendiğinde yeniden başlatılır. Maalesef bu, şu anda çalışan betikleri bozabilir!\n\nDiğer güncellemelerden haberdar edilmek istemediğinizden emin misiniz?"
    },
    "Ask_if_unknown": {
       "message": "Bilinmiyorsa sor"
@@ -395,7 +395,7 @@
       "message": "Tümünü temizle"
    },
    "Click_here_to_allow_TM_to_access_the_following_hosts_0hostlist0": {
-      "message": "Lütfen Tamam'a tıklayarak AlcoolGrease'in şu sunuculara erişmesine izin verin:\n\n$hostlist$",
+      "message": "Lütfen Tamam'a tıklayarak Oligochrome Grease'in şu sunuculara erişmesine izin verin:\n\n$hostlist$",
       "placeholders": {
          "hostlist": {
             "content": "$1"
@@ -403,10 +403,10 @@
       }
    },
    "Click_here_to_allow_TM_to_make_use_of_a_proxy": {
-      "message": "Lütfen Tamam'a tıklayarak AlcoolGrease'in bir proxy kullanmasına izin verin."
+      "message": "Lütfen Tamam'a tıklayarak Oligochrome Grease'in bir proxy kullanmasına izin verin."
    },
    "Click_here_to_allow_TM_to_start_downloads": {
-      "message": "AlcoolGrease'in anında indirmeye başlamasına izin vermek için Tamam'a tıklayın."
+      "message": "Oligochrome Grease'in anında indirmeye başlamasına izin vermek için Tamam'a tıklayın."
    },
    "Click_here_to_install_it_": {
       "message": "Kurmak için buraya tıklayın."
@@ -848,7 +848,7 @@
       }
    },
    "Include_TM_settings": {
-      "message": "AlcoolGrease ayarlarını dahil et"
+      "message": "Oligochrome Grease ayarlarını dahil et"
    },
    "Include_s__": {
       "message": "Dahil edilenler"
@@ -943,8 +943,8 @@
    "Learn_more": {
       "message": "Daha fazla bilgi"
    },
-   "Limited_runtime_host_permissions_might_break_some_AlcoolGrease_features_": {
-      "message": "Sınırlı çalışma zamanı sunucu izinleri, betik güncellemesi ve GM_xmlhttpRequest gibi bazı AlcoolGrease özelliklerini bozabilir!"
+   "Limited_runtime_host_permissions_might_break_some_Oligochrome Grease_features_": {
+      "message": "Sınırlı çalışma zamanı sunucu izinleri, betik güncellemesi ve GM_xmlhttpRequest gibi bazı Oligochrome Grease özelliklerini bozabilir!"
    },
    "Line_Case_Insensitive": {
       "message": "Harfe duyarsız satır"
@@ -1256,8 +1256,8 @@
    "Resources": {
       "message": "Kaynaklar"
    },
-   "Restart_AlcoolGrease": {
-      "message": "AlcoolGrease'i yeniden başlat"
+   "Restart_Oligochrome Grease": {
+      "message": "Oligochrome Grease'i yeniden başlat"
    },
    "Restore": {
       "message": "Geri getir"
@@ -1286,8 +1286,8 @@
    "Save_to_disk": {
       "message": "Diske kaydet"
    },
-   "Scan_the_QR_code_to_use_AlcoolGrease_on_your_phone_or_tablet_": {
-      "message": "AlcoolGrease'i telefonunuzda veya tabletinizde kullanmak için QR kodunu tarayın"
+   "Scan_the_QR_code_to_use_Oligochrome Grease_on_your_phone_or_tablet_": {
+      "message": "Oligochrome Grease'i telefonunuzda veya tabletinizde kullanmak için QR kodunu tarayın"
    },
    "Script_0name0_is_slowing_down_some_page_loads_": {
       "message": "'$name$' betiği sayfalarınızın yüklenmesini yavaşlatıyor",
@@ -1502,29 +1502,29 @@
    "Tags": {
       "message": "Etiketler"
    },
-   "AlcoolGrease_and_script_version": {
-      "message": "AlcoolGrease + betik sürümü"
+   "Oligochrome Grease_and_script_version": {
+      "message": "Oligochrome Grease + betik sürümü"
    },
-   "AlcoolGrease_has_no_access_to_this_page": {
-      "message": "AlcoolGrease bu sayfaya erişemiyor"
+   "Oligochrome Grease_has_no_access_to_this_page": {
+      "message": "Oligochrome Grease bu sayfaya erişemiyor"
    },
-   "AlcoolGrease_has_no_file_access_permission_": {
-      "message": "AlcoolGrease'in yerel dosyalara erişme izni yok!"
+   "Oligochrome Grease_has_no_file_access_permission_": {
+      "message": "Oligochrome Grease'in yerel dosyalara erişme izni yok!"
    },
-   "AlcoolGrease_is_available_on_mobile_platforms": {
-      "message": "AlcoolGrease mobil platformlarda da kullanılabilir"
+   "Oligochrome Grease_is_available_on_mobile_platforms": {
+      "message": "Oligochrome Grease mobil platformlarda da kullanılabilir"
    },
-   "AlcoolGrease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
-      "message": "Bu devre dışı bırakıldığında AlcoolGrease güvenli olmayan içeriklere (unsafeWindow, sayfanın işlevleri ve değişkenleri) erişemeyebilir."
+   "Oligochrome Grease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
+      "message": "Bu devre dışı bırakıldığında Oligochrome Grease güvenli olmayan içeriklere (unsafeWindow, sayfanın işlevleri ve değişkenleri) erişemeyebilir."
    },
-   "AlcoolGrease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
-      "message": "Bu değişikliğin uygulanması için AlcoolGrease'i yeniden başlatmanız gerekir.\n\nDevam etmek istiyor musunuz?"
+   "Oligochrome Grease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
+      "message": "Bu değişikliğin uygulanması için Oligochrome Grease'i yeniden başlatmanız gerekir.\n\nDevam etmek istiyor musunuz?"
    },
-   "AlcoolGrease_version": {
-      "message": "Yalnızca AlcoolGrease sürümü"
+   "Oligochrome Grease_version": {
+      "message": "Yalnızca Oligochrome Grease sürümü"
    },
-   "AlcoolGrease_won_t_inject_into_other_tab_types_anymore_": {
-      "message": "AlcoolGrease artık diğer sekme türlerine enjekte edilmeyecek!"
+   "Oligochrome Grease_won_t_inject_into_other_tab_types_anymore_": {
+      "message": "Oligochrome Grease artık diğer sekme türlerine enjekte edilmeyecek!"
    },
    "Templates": {
       "message": "Şablonlar"
@@ -1607,8 +1607,8 @@
    "This_is_a_userscript": {
       "message": "Bu kullanıcı betiği Javascript ile yazılmıştır"
    },
-   "This_option_allows_the_AlcoolGrease_homepage_and_some_script_hosting_pages_to_determine_the_AlcoolGrease_version_and_whether_a_script_is_installed_": {
-      "message": "Bu seçenek, AlcoolGrease ana sayfasının ve bazı betik barındırma sayfalarının AlcoolGrease sürümünü ve bazı temel betik bilgilerini (yüklü olup olmadığı, sürümü, etkin olup olmadığı) öğrenmesine izin verir."
+   "This_option_allows_the_Oligochrome Grease_homepage_and_some_script_hosting_pages_to_determine_the_Oligochrome Grease_version_and_whether_a_script_is_installed_": {
+      "message": "Bu seçenek, Oligochrome Grease ana sayfasının ve bazı betik barındırma sayfalarının Oligochrome Grease sürümünü ve bazı temel betik bilgilerini (yüklü olup olmadığı, sürümü, etkin olup olmadığı) öğrenmesine izin verir."
    },
    "This_script_does_not_provide_any__include_information_": {
       "message": "Bu betik herhangi bir @include bilgisi sağlamıyor."
@@ -1626,7 +1626,7 @@
       "message": "Bu betik kara listeye alındı!"
    },
    "This_script_stores_data": {
-      "message": "Bu betik AlcoolGrease için veri depolar."
+      "message": "Bu betik Oligochrome Grease için veri depolar."
    },
    "This_script_was_deleted": {
       "message": "Bu betik silindi"
@@ -1654,7 +1654,7 @@
       "message": "Bu betik çalıştırılmadı"
    },
    "This_script_was_not_executed_yet": {
-      "message": "Bu betik henüz çalıştırılmadı\n\nMuhtemel nedenler: Sayfa yüklendiğinde... \n1. AlcoolGrease hazır değildi.\n2. betik mevcut değildi veya devre dışı bırakıldı.\n3. URL eşleşmedi (JavaScript aracılığıyla URL'yi değiştiren tek sayfa uygulamalarında yaygındır)\n\nSekmeyi etkinleştirin ve/veya yeniden yükleyin veya daha genel bir `@match` kullanın ve URL değişikliklerini `window.onurlchange` ile algılayın."
+      "message": "Bu betik henüz çalıştırılmadı\n\nMuhtemel nedenler: Sayfa yüklendiğinde... \n1. Oligochrome Grease hazır değildi.\n2. betik mevcut değildi veya devre dışı bırakıldı.\n3. URL eşleşmedi (JavaScript aracılığıyla URL'yi değiştiren tek sayfa uygulamalarında yaygındır)\n\nSekmeyi etkinleştirin ve/veya yeniden yükleyin veya daha genel bir `@match` kullanın ve URL değişikliklerini `window.onurlchange` ile algılayın."
    },
    "This_tag_is_not_part_of_the_system_tag_list_": {
       "message": "Bu etiket sistem etiket listesinde yer almıyor"
@@ -1676,8 +1676,8 @@
    "This_will_remove_all_scripts_and_reset_all_settings_Ok_": {
       "message": "Tüm betikleri kaldırmak ve tüm ayarları sıfırlamak istediğinizden emin misiniz?"
    },
-   "This_will_restart_AlcoolGrease_Ok_": {
-      "message": "AlcoolGrease'i yeniden başlatmak istediğinizden emin misiniz?"
+   "This_will_restart_Oligochrome Grease_Ok_": {
+      "message": "Oligochrome Grease'i yeniden başlatmak istediğinizden emin misiniz?"
    },
    "Today": {
       "message": "Bugün"
@@ -1898,13 +1898,13 @@
       "message": "Kullanıcı betiği güncellemesi"
    },
    "You_can_add_your_custom_CSS_rules_here_": {
-      "message": "AlcoolGrease kullanıcı arayüzü için kendi CSS kurallarınızı buraya ekleyebilirsiniz. Bunun bir şeyleri bozması durumunda seçenekler sayfasının adresini sonuna ?layout=reset ekleyerek varsayılan düzeni geri getirebilirsiniz."
+      "message": "Oligochrome Grease kullanıcı arayüzü için kendi CSS kurallarınızı buraya ekleyebilirsiniz. Bunun bir şeyleri bozması durumunda seçenekler sayfasının adresini sonuna ?layout=reset ekleyerek varsayılan düzeni geri getirebilirsiniz."
    },
    "You_can_add_your_custom_linter_config_here_": {
       "message": "Buraya kişisel linter ayarınızı ekleyebilirsiniz."
    },
    "Your_language_is_not_supported__Click_here_to_get_intructions_how_to_translate_TM_": {
-      "message": "Diliniz desteklenmiyor mu?\nAlcoolGrease'i nasıl tercüme edilebileceğiniz öğrenmek için buraya tıklayın"
+      "message": "Diliniz desteklenmiyor mu?\nOligochrome Grease'i nasıl tercüme edilebileceğiniz öğrenmek için buraya tıklayın"
    },
    "Your_whitelist_seems_to_include_executable_files_This_means_your_userscripts_may_download_malware_or_spyware_to_your_harddisk_": {
       "message": "Beyaz listenizde çalıştırılabilir dosyalar var!\nBu durumda kullanıcı betikleriniz sabit diskinize kötü amaçlı yazılım veya casus yazılım indirebilir!"
@@ -1925,28 +1925,28 @@
       "message": "Change the web at will with userscripts"
    },
    "extName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extNameBeta": {
-      "message": "AlcoolGrease BETA"
+      "message": "Oligochrome Grease BETA"
    },
    "extNameClassic": {
-      "message": "AlcoolGrease Classic"
+      "message": "Oligochrome Grease Classic"
    },
    "extNameLegacy": {
-      "message": "AlcoolGrease Legacy"
+      "message": "Oligochrome Grease Legacy"
    },
    "extShortName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extShortNameBeta": {
-      "message": "AG BETA"
+      "message": "OG BETA"
    },
    "extShortNameClassic": {
-      "message": "AG Classic"
+      "message": "OG Classic"
    },
    "extShortNameLegacy": {
-      "message": "AG Legacy"
+      "message": "OG Legacy"
    },
    "fatal_error": {
       "message": "Kritik hata"

@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const TOOLBAR_STORAGE_KEY = 'ag_editor_toolbar_config_v1';
+  const TOOLBAR_STORAGE_KEY = 'og_editor_toolbar_config_v1';
 
   const DEFAULT_TOOLBAR_CONFIG = {
     enabled: true,
@@ -72,13 +72,13 @@
     try {
       localStorage.setItem(TOOLBAR_STORAGE_KEY, JSON.stringify(cfg));
     } catch (e) {
-      console.warn('AlcoolGrease toolbar: failed to save config', e);
+      console.warn('Oligochrome Grease toolbar: failed to save config', e);
     }
   }
 
   function mountToolbar(editorContainer) {
-    if (!editorContainer || editorContainer.dataset.agToolbarMounted) return;
-    editorContainer.dataset.agToolbarMounted = '1';
+    if (!editorContainer || editorContainer.dataset.ogToolbarMounted) return;
+    editorContainer.dataset.ogToolbarMounted = '1';
 
     let config = loadToolbarConfig();
     const tabContent = editorContainer.closest('[name^="tabview_content"]') || editorContainer.parentElement;
@@ -87,40 +87,40 @@
       editorContainer.previousElementSibling;
 
     const toolbar = document.createElement('div');
-    toolbar.className = 'ag-quick-toolbar';
+    toolbar.className = 'og-quick-toolbar';
     toolbar.setAttribute('role', 'toolbar');
-    toolbar.setAttribute('aria-label', 'AlcoolGrease Quick Toolbar');
+    toolbar.setAttribute('aria-label', 'Oligochrome Grease Quick Toolbar');
 
     const track = document.createElement('div');
-    track.className = 'ag-toolbar-track';
+    track.className = 'og-toolbar-track';
 
     const controls = document.createElement('div');
-    controls.className = 'ag-toolbar-controls';
+    controls.className = 'og-toolbar-controls';
 
     const overflowBtn = document.createElement('button');
     overflowBtn.type = 'button';
-    overflowBtn.className = 'ag-tb-btn';
+    overflowBtn.className = 'og-tb-btn';
     overflowBtn.title = 'More actions';
     overflowBtn.innerHTML = ICONS.chevronDown;
     overflowBtn.hidden = true;
 
     const overflowPopover = document.createElement('div');
-    overflowPopover.className = 'ag-popover ag-overflow-list';
+    overflowPopover.className = 'og-popover og-overflow-list';
     overflowPopover.hidden = true;
 
     const settingsBtn = document.createElement('button');
     settingsBtn.type = 'button';
-    settingsBtn.className = 'ag-tb-btn';
+    settingsBtn.className = 'og-tb-btn';
     settingsBtn.title = 'Customize Quick Toolbar';
     settingsBtn.innerHTML = ICONS.settings;
 
     const settingsPopover = document.createElement('div');
-    settingsPopover.className = 'ag-popover';
+    settingsPopover.className = 'og-popover';
     settingsPopover.hidden = true;
 
     const restorePill = document.createElement('button');
     restorePill.type = 'button';
-    restorePill.className = 'ag-restore-toolbar-pill';
+    restorePill.className = 'og-restore-toolbar-pill';
     restorePill.textContent = 'Show Quick Toolbar';
     restorePill.hidden = true;
     document.body.appendChild(restorePill);
@@ -192,7 +192,7 @@
         cm.on('change', () => {
           const dirty = !cm.isClean();
           toolbar.querySelectorAll('[data-is-save="1"]').forEach((btn) => {
-            btn.classList.toggle('ag-dirty', dirty);
+            btn.classList.toggle('og-dirty', dirty);
           });
         });
       }
@@ -212,12 +212,12 @@
     function createButtonElement(item) {
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = 'ag-tb-btn';
+      btn.className = 'og-tb-btn';
       btn.dataset.itemId = item.id;
       if (item.isSave) btn.dataset.isSave = '1';
       btn.title = item.title;
-      btn.innerHTML = `${item.icon}<span class="ag-tb-label"></span>`;
-      btn.querySelector('.ag-tb-label').textContent = item.label;
+      btn.innerHTML = `${item.icon}<span class="og-tb-label"></span>`;
+      btn.querySelector('.og-tb-label').textContent = item.label;
       btn.style.fontSize = `${(12 * config.iconScale).toFixed(1)}px`;
       btn.addEventListener('click', (e) => {
         e.preventDefault();
@@ -254,7 +254,7 @@
       }
 
       if (config.overflowMode === 'dropdown' || track.scrollWidth > track.clientWidth + 1) {
-        const buttons = Array.from(track.querySelectorAll('.ag-tb-btn'));
+        const buttons = Array.from(track.querySelectorAll('.og-tb-btn'));
         let hasOverflow = false;
         buttons.forEach((btn) => {
           if (btn.offsetLeft + btn.offsetWidth > track.clientWidth) {
@@ -277,7 +277,7 @@
         if (config.hiddenItems[item.id]) return;
         if (config.showSeparators && visibleCount > 0 && visibleCount % 4 === 0) {
           const sep = document.createElement('span');
-          sep.className = 'ag-tb-separator';
+          sep.className = 'og-tb-separator';
           track.appendChild(sep);
         }
         track.appendChild(createButtonElement(item));
@@ -288,54 +288,54 @@
 
     function renderSettings() {
       settingsPopover.innerHTML = `
-        <div class="ag-settings-group">
-          <span class="ag-settings-title">AlcoolGrease Toolbar Settings</span>
-          <label class="ag-settings-row">
+        <div class="og-settings-group">
+          <span class="og-settings-title">Oligochrome Grease Toolbar Settings</span>
+          <label class="og-settings-row">
             <span>Enable Quick Toolbar</span>
-            <input type="checkbox" id="ag-cfg-enabled" ${config.enabled ? 'checked' : ''}>
+            <input type="checkbox" id="og-cfg-enabled" ${config.enabled ? 'checked' : ''}>
           </label>
-          <div class="ag-settings-row">
+          <div class="og-settings-row">
             <span>Button Labels</span>
-            <select id="ag-cfg-label">
+            <select id="og-cfg-label">
               <option value="icon-only" ${config.labelMode === 'icon-only' ? 'selected' : ''}>Icon Only (Hover Name)</option>
               <option value="side" ${config.labelMode === 'side' ? 'selected' : ''}>Text Beside Icon</option>
               <option value="below" ${config.labelMode === 'below' ? 'selected' : ''}>Text Below Icon</option>
             </select>
           </div>
-          <div class="ag-settings-row">
+          <div class="og-settings-row">
             <span>When Toolbar Full</span>
-            <select id="ag-cfg-overflow">
+            <select id="og-cfg-overflow">
               <option value="wrap" ${config.overflowMode === 'wrap' ? 'selected' : ''}>Additional Toolbar Lines</option>
               <option value="dropdown" ${config.overflowMode === 'dropdown' ? 'selected' : ''}>Dropdown Arrow Menu</option>
               <option value="collapse-text" ${config.overflowMode === 'collapse-text' ? 'selected' : ''}>Collapse to Icons Only</option>
             </select>
           </div>
-          <div class="ag-settings-row">
+          <div class="og-settings-row">
             <span>Icon Scale (${Math.round(config.iconScale * 100)}%)</span>
-            <input type="range" id="ag-cfg-scale" min="0.8" max="1.5" step="0.1" value="${config.iconScale}">
+            <input type="range" id="og-cfg-scale" min="0.8" max="1.5" step="0.1" value="${config.iconScale}">
           </div>
-          <label class="ag-settings-row">
+          <label class="og-settings-row">
             <span>Group Separators</span>
-            <input type="checkbox" id="ag-cfg-sep" ${config.showSeparators ? 'checked' : ''}>
+            <input type="checkbox" id="og-cfg-sep" ${config.showSeparators ? 'checked' : ''}>
           </label>
         </div>
-        <div class="ag-settings-group">
-          <span class="ag-settings-title">Visible Buttons & Order</span>
-          <div class="ag-items-checklist" id="ag-cfg-items"></div>
+        <div class="og-settings-group">
+          <span class="og-settings-title">Visible Buttons &amp; Order</span>
+          <div class="og-items-checklist" id="og-cfg-items"></div>
         </div>
       `;
 
-      const list = settingsPopover.querySelector('#ag-cfg-items');
+      const list = settingsPopover.querySelector('#og-cfg-items');
       discoveredItems.forEach((item, idx) => {
         const row = document.createElement('div');
-        row.className = 'ag-check-item';
+        row.className = 'og-check-item';
         const checked = !config.hiddenItems[item.id];
         row.innerHTML = `
-          <label class="ag-check-left" title="${item.title}">
+          <label class="og-check-left" title="${item.title}">
             <input type="checkbox" data-id="${item.id}" ${checked ? 'checked' : ''}>
             <span>${item.label}</span>
           </label>
-          <span class="ag-order-btns">
+          <span class="og-order-btns">
             <button type="button" data-dir="-1" title="Move Up">&#9650;</button>
             <button type="button" data-dir="1" title="Move Down">&#9660;</button>
           </span>
@@ -346,7 +346,7 @@
           saveToolbarConfig(config);
           renderButtons();
         });
-        row.querySelectorAll('.ag-order-btns button').forEach((btn) => {
+        row.querySelectorAll('.og-order-btns button').forEach((btn) => {
           btn.addEventListener('click', (e) => {
             e.stopPropagation();
             const dir = Number(btn.dataset.dir);
@@ -363,27 +363,27 @@
         list.appendChild(row);
       });
 
-      settingsPopover.querySelector('#ag-cfg-enabled').addEventListener('change', (e) => {
+      settingsPopover.querySelector('#og-cfg-enabled').addEventListener('change', (e) => {
         config.enabled = e.target.checked;
         saveToolbarConfig(config);
         applyLayoutAndOverflow();
       });
-      settingsPopover.querySelector('#ag-cfg-label').addEventListener('change', (e) => {
+      settingsPopover.querySelector('#og-cfg-label').addEventListener('change', (e) => {
         config.labelMode = e.target.value;
         saveToolbarConfig(config);
         applyLayoutAndOverflow();
       });
-      settingsPopover.querySelector('#ag-cfg-overflow').addEventListener('change', (e) => {
+      settingsPopover.querySelector('#og-cfg-overflow').addEventListener('change', (e) => {
         config.overflowMode = e.target.value;
         saveToolbarConfig(config);
         applyLayoutAndOverflow();
       });
-      settingsPopover.querySelector('#ag-cfg-scale').addEventListener('input', (e) => {
+      settingsPopover.querySelector('#og-cfg-scale').addEventListener('input', (e) => {
         config.iconScale = parseFloat(e.target.value) || 1.0;
         saveToolbarConfig(config);
         renderButtons();
       });
-      settingsPopover.querySelector('#ag-cfg-sep').addEventListener('change', (e) => {
+      settingsPopover.querySelector('#og-cfg-sep').addEventListener('change', (e) => {
         config.showSeparators = e.target.checked;
         saveToolbarConfig(config);
         renderButtons();
@@ -424,7 +424,36 @@
   }
 
   // =========================================================================
-  // Feature 2: First-Run Empty-State Onboarding & Local Server Sync UI
+  // Disable External Cloud Sync APIs in Settings UI (Keep Local Repo Sync)
+  // =========================================================================
+
+  function hideExternalCloudSyncOptions() {
+    if (!location.pathname.endsWith('options.html')) return;
+    // Hide external OAuth sync providers (Google Drive, Dropbox, OneDrive, Yandex)
+    document.querySelectorAll('select option').forEach((opt) => {
+      const val = (opt.value || '').toLowerCase();
+      const txt = (opt.textContent || '').toLowerCase();
+      if (
+        ['drive', 'gdrive', 'dropbox', 'onedrive', 'yandex', 'pastebin', 'chromesync'].some(
+          (k) => val.includes(k) || txt.includes(k)
+        )
+      ) {
+        opt.disabled = true;
+        opt.hidden = true;
+      }
+    });
+    // Hide external cloud sync containers by key/id
+    document.querySelectorAll('[id*="sync_enabled"], [id*="sync_type"], [id*="gd_config"], [id*="db_config"], [id*="od_config"], [id*="ya_config"]').forEach((el) => {
+      const row = el.closest('tr, .setting_row, div');
+      if (row && !row.dataset.ogCloudHidden) {
+        row.dataset.ogCloudHidden = '1';
+        row.style.display = 'none';
+      }
+    });
+  }
+
+  // =========================================================================
+  // Empty-State Onboarding & Local Server Sync UI (127.0.0.1:8765 -> 8766)
   // =========================================================================
 
   function computeLineDiff(oldText, newText) {
@@ -441,25 +470,16 @@
         i++;
         j++;
       } else {
-        // Look ahead up to 12 lines for resync
         let foundInNew = -1;
         let foundInOld = -1;
         for (let k = 1; k <= 12; k++) {
-          if (foundInNew === -1 && j + k < newLines.length && oldLines[i] === newLines[j + k]) {
-            foundInNew = j + k;
-          }
-          if (foundInOld === -1 && i + k < oldLines.length && oldLines[i + k] === newLines[j]) {
-            foundInOld = i + k;
-          }
+          if (foundInNew === -1 && j + k < newLines.length && oldLines[i] === newLines[j + k]) foundInNew = j + k;
+          if (foundInOld === -1 && i + k < oldLines.length && oldLines[i + k] === newLines[j]) foundInOld = i + k;
         }
         if (foundInNew !== -1 && (foundInOld === -1 || foundInNew - j <= foundInOld - i)) {
-          while (j < foundInNew) {
-            result.push({ type: 'add', text: '+ ' + newLines[j++] });
-          }
+          while (j < foundInNew) result.push({ type: 'add', text: '+ ' + newLines[j++] });
         } else if (foundInOld !== -1) {
-          while (i < foundInOld) {
-            result.push({ type: 'del', text: '- ' + oldLines[i++] });
-          }
+          while (i < foundInOld) result.push({ type: 'del', text: '- ' + oldLines[i++] });
         } else {
           if (i < oldLines.length) result.push({ type: 'del', text: '- ' + oldLines[i++] });
           if (j < newLines.length) result.push({ type: 'add', text: '+ ' + newLines[j++] });
@@ -470,52 +490,51 @@
   }
 
   function showOnboardingModal() {
-    if (document.getElementById('ag-onboarding-modal')) return;
-    if (sessionStorage.getItem('ag_onboarding_dismissed') === '1') return;
+    if (document.getElementById('og-onboarding-modal')) return;
+    if (sessionStorage.getItem('og_onboarding_dismissed') === '1') return;
 
     const backdrop = document.createElement('div');
-    backdrop.id = 'ag-onboarding-modal';
-    backdrop.className = 'ag-modal-backdrop';
+    backdrop.id = 'og-onboarding-modal';
+    backdrop.className = 'og-modal-backdrop';
     backdrop.innerHTML = `
-      <div class="ag-modal-card">
-        <div class="ag-modal-header">
-          <span>Welcome to AlcoolGrease — Get Started</span>
-          <button type="button" class="ag-btn-secondary" id="ag-ob-close">Skip</button>
+      <div class="og-modal-card">
+        <div class="og-modal-header">
+          <span>Welcome to Oligochrome Grease — Get Started</span>
+          <button type="button" class="og-btn-secondary" id="og-ob-close">Skip</button>
         </div>
-        <div class="ag-modal-body">
-          <p>No userscripts are currently installed. Import your existing scripts from Tampermonkey, Greasemonkey, or Violentmonkey, or connect a Cloud Sync provider to restore your library:</p>
-          <div class="ag-action-grid">
-            <button type="button" class="ag-action-card" id="ag-ob-import-file">
+        <div class="og-modal-body">
+          <p>No userscripts are currently installed. Import your existing scripts from Tampermonkey, Greasemonkey, or Violentmonkey, or load from your local repository:</p>
+          <div class="og-action-grid">
+            <button type="button" class="og-action-card" id="og-ob-import-file">
               <strong>Import Backup (.zip / .json / .user.js)</strong>
               <p style="margin:6px 0 0;opacity:0.8;font-size:12px;">Import an exported archive or script files from Tampermonkey, Greasemonkey, or Violentmonkey.</p>
             </button>
-            <button type="button" class="ag-action-card" id="ag-ob-import-url">
-              <strong>Import from URL / Local Server</strong>
+            <button type="button" class="og-action-card" id="og-ob-import-url">
+              <strong>Import from Local Server / URL</strong>
               <p style="margin:6px 0 0;opacity:0.8;font-size:12px;">Fetch scripts directly from a URL or local repository (127.0.0.1:8765 / 8766).</p>
             </button>
-            <button type="button" class="ag-action-card" id="ag-ob-cloud">
-              <strong>Configure Cloud Integration</strong>
-              <p style="margin:6px 0 0;opacity:0.8;font-size:12px;">Connect Google Drive, Dropbox, OneDrive, Yandex, or WebDAV in Settings.</p>
+            <button type="button" class="og-action-card" id="og-ob-new-script">
+              <strong>Create New Userscript</strong>
+              <p style="margin:6px 0 0;opacity:0.8;font-size:12px;">Open the Oligochrome Grease editor with the Quick-Action Toolbar.</p>
             </button>
           </div>
-          <input type="file" id="ag-ob-file-input" multiple accept=".zip,.json,.js" hidden>
+          <input type="file" id="og-ob-file-input" multiple accept=".zip,.json,.js" hidden>
         </div>
       </div>
     `;
     document.body.appendChild(backdrop);
 
     const closeModal = () => {
-      sessionStorage.setItem('ag_onboarding_dismissed', '1');
+      sessionStorage.setItem('og_onboarding_dismissed', '1');
       backdrop.remove();
     };
 
-    backdrop.querySelector('#ag-ob-close').addEventListener('click', closeModal);
-
-    backdrop.querySelector('#ag-ob-import-file').addEventListener('click', () => {
-      backdrop.querySelector('#ag-ob-file-input').click();
+    backdrop.querySelector('#og-ob-close').addEventListener('click', closeModal);
+    backdrop.querySelector('#og-ob-import-file').addEventListener('click', () => {
+      backdrop.querySelector('#og-ob-file-input').click();
     });
 
-    backdrop.querySelector('#ag-ob-file-input').addEventListener('change', async (e) => {
+    backdrop.querySelector('#og-ob-file-input').addEventListener('change', async (e) => {
       const files = Array.from(e.target.files || []);
       if (!files.length) return;
       for (const file of files) {
@@ -530,7 +549,7 @@
       setTimeout(() => location.reload(), 600);
     });
 
-    backdrop.querySelector('#ag-ob-import-url').addEventListener('click', () => {
+    backdrop.querySelector('#og-ob-import-url').addEventListener('click', () => {
       const url = prompt('Enter userscript or backup URL:', 'http://127.0.0.1:8765/');
       if (url) {
         chrome.runtime.sendMessage({ method: 'importEx', url, reload: true });
@@ -539,52 +558,51 @@
       }
     });
 
-    backdrop.querySelector('#ag-ob-cloud').addEventListener('click', () => {
+    backdrop.querySelector('#og-ob-new-script').addEventListener('click', () => {
       closeModal();
-      window.location.hash = 'nav=settings';
-      const settingsTab = document.querySelector('[tvid="settings"]');
-      if (settingsTab) settingsTab.click();
+      const newTab = document.querySelector('[tvid="new-user-script"]');
+      if (newTab) newTab.click();
     });
   }
 
   function showDiffConfirmModal(proposal) {
     return new Promise((resolve) => {
       const backdrop = document.createElement('div');
-      backdrop.className = 'ag-modal-backdrop';
+      backdrop.className = 'og-modal-backdrop';
       const diffLines = computeLineDiff(proposal.remoteCode, proposal.localCode);
       const diffHtml = diffLines
         .map((line) => {
           const esc = line.text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-          const cls = line.type === 'add' ? 'ag-diff-add' : line.type === 'del' ? 'ag-diff-del' : 'ag-diff-ctx';
+          const cls = line.type === 'add' ? 'og-diff-add' : line.type === 'del' ? 'og-diff-del' : 'og-diff-ctx';
           return `<span class="${cls}">${esc || ' '}</span>`;
         })
         .join('');
 
       backdrop.innerHTML = `
-        <div class="ag-modal-card">
-          <div class="ag-modal-header">
+        <div class="og-modal-card">
+          <div class="og-modal-header">
             <span>Push Local Update to Server: ${proposal.name}</span>
             <span>Installed v${proposal.localVersion} &gt; Server v${proposal.remoteVersion}</span>
           </div>
-          <div class="ag-modal-body">
+          <div class="og-modal-body">
             <div><strong>Target Upload URL:</strong> <code>${proposal.uploadUrl}</code></div>
             <div><strong>Update / Download URL:</strong> <code>${proposal.updateUrl}</code></div>
             <p style="margin:8px 0 4px;">Review differences (<code>-</code> server file, <code>+</code> installed version):</p>
-            <div class="ag-diff-box">${diffHtml}</div>
+            <div class="og-diff-box">${diffHtml}</div>
           </div>
-          <div class="ag-modal-footer">
-            <button type="button" class="ag-btn-secondary" id="ag-diff-skip">Skip</button>
-            <button type="button" class="ag-btn-primary" id="ag-diff-confirm">Overwrite Server File &amp; Update URLs</button>
+          <div class="og-modal-footer">
+            <button type="button" class="og-btn-secondary" id="og-diff-skip">Skip</button>
+            <button type="button" class="og-btn-primary" id="og-diff-confirm">Overwrite Server File &amp; Update URLs</button>
           </div>
         </div>
       `;
       document.body.appendChild(backdrop);
 
-      backdrop.querySelector('#ag-diff-skip').addEventListener('click', () => {
+      backdrop.querySelector('#og-diff-skip').addEventListener('click', () => {
         backdrop.remove();
         resolve(false);
       });
-      backdrop.querySelector('#ag-diff-confirm').addEventListener('click', () => {
+      backdrop.querySelector('#og-diff-confirm').addEventListener('click', () => {
         backdrop.remove();
         resolve(true);
       });
@@ -597,7 +615,7 @@
       const confirmed = await showDiffConfirmModal(proposal);
       if (confirmed) {
         await new Promise((res) => {
-          chrome.runtime.sendMessage({ method: 'agConfirmPushScript', proposal }, () => res());
+          chrome.runtime.sendMessage({ method: 'ogConfirmPushScript', proposal }, () => res());
         });
       }
     }
@@ -605,78 +623,76 @@
 
   function injectLocalSyncControls() {
     if (!location.pathname.endsWith('options.html')) return;
-    if (document.getElementById('ag-local-sync-controls')) return;
+    if (document.getElementById('og-local-sync-controls')) return;
 
     const host = document.querySelector('#main_options, .tv_contents, body');
     if (!host) return;
 
     const bar = document.createElement('div');
-    bar.id = 'ag-local-sync-controls';
-    bar.className = 'ag-local-sync-bar';
+    bar.id = 'og-local-sync-controls';
+    bar.className = 'og-local-sync-bar';
     bar.innerHTML = `
-      <div class="ag-local-sync-group">
-        <strong>AlcoolGrease Local Repo Sync (127.0.0.1:8765 &rarr; 8766):</strong>
-        <label><input type="checkbox" id="ag-opt-auto-push"> Auto-check newer local versions</label>
-        <label><input type="checkbox" id="ag-opt-auto-publish"> Auto-publish scripts missing URLs</label>
+      <div class="og-local-sync-group">
+        <strong>Oligochrome Grease Local Repo Sync (127.0.0.1:8765 &rarr; 8766):</strong>
+        <label><input type="checkbox" id="og-opt-auto-push"> Auto-check newer local versions</label>
+        <label><input type="checkbox" id="og-opt-auto-publish"> Auto-publish scripts missing URLs</label>
       </div>
-      <div class="ag-local-sync-group">
-        <button type="button" class="ag-btn-secondary" id="ag-btn-check-push">Check &amp; Push Newer Versions</button>
-        <button type="button" class="ag-btn-secondary" id="ag-btn-publish-missing">Publish Scripts Missing URLs</button>
+      <div class="og-local-sync-group">
+        <button type="button" class="og-btn-secondary" id="og-btn-check-push">Check &amp; Push Newer Versions</button>
+        <button type="button" class="og-btn-secondary" id="og-btn-publish-missing">Publish Scripts Missing URLs</button>
       </div>
     `;
     host.insertBefore(bar, host.firstChild);
 
-    chrome.storage.local.get(['ag_auto_push_enabled', 'ag_auto_publish_enabled'], (res) => {
-      bar.querySelector('#ag-opt-auto-push').checked = res.ag_auto_push_enabled !== false;
-      bar.querySelector('#ag-opt-auto-publish').checked = res.ag_auto_publish_enabled !== false;
+    chrome.storage.local.get(['og_auto_push_enabled', 'og_auto_publish_enabled'], (res) => {
+      bar.querySelector('#og-opt-auto-push').checked = res.og_auto_push_enabled !== false;
+      bar.querySelector('#og-opt-auto-publish').checked = res.og_auto_publish_enabled !== false;
     });
 
-    bar.querySelector('#ag-opt-auto-push').addEventListener('change', (e) => {
-      chrome.storage.local.set({ ag_auto_push_enabled: e.target.checked });
+    bar.querySelector('#og-opt-auto-push').addEventListener('change', (e) => {
+      chrome.storage.local.set({ og_auto_push_enabled: e.target.checked });
     });
-    bar.querySelector('#ag-opt-auto-publish').addEventListener('change', (e) => {
-      chrome.storage.local.set({ ag_auto_publish_enabled: e.target.checked });
+    bar.querySelector('#og-opt-auto-publish').addEventListener('change', (e) => {
+      chrome.storage.local.set({ og_auto_publish_enabled: e.target.checked });
     });
 
-    bar.querySelector('#ag-btn-check-push').addEventListener('click', () => {
-      chrome.runtime.sendMessage({ method: 'agRunLocalVersionAudit', manual: true }, (resp) => {
+    bar.querySelector('#og-btn-check-push').addEventListener('click', () => {
+      chrome.runtime.sendMessage({ method: 'ogRunLocalVersionAudit', manual: true }, (resp) => {
         if (resp && resp.proposals && resp.proposals.length) {
           processLocalSyncProposals(resp.proposals);
         } else {
-          alert('AlcoolGrease: All scripts with 127.0.0.1:8765 updateURLs are up to date.');
+          alert('Oligochrome Grease: All scripts with 127.0.0.1:8765 updateURLs are up to date.');
         }
       });
     });
 
-    bar.querySelector('#ag-btn-publish-missing').addEventListener('click', () => {
-      chrome.runtime.sendMessage({ method: 'agRunMissingUrlPublish', manual: true }, (resp) => {
+    bar.querySelector('#og-btn-publish-missing').addEventListener('click', () => {
+      chrome.runtime.sendMessage({ method: 'ogRunMissingUrlPublish', manual: true }, (resp) => {
         const count = (resp && resp.publishedCount) || 0;
-        alert(`AlcoolGrease: Published ${count} script(s) missing downloadURL/updateURL to http://127.0.0.1:8766/.`);
+        alert(`Oligochrome Grease: Published ${count} script(s) missing downloadURL/updateURL to http://127.0.0.1:8766/.`);
       });
     });
   }
 
   function checkEmptyStateAndSync() {
     if (!location.pathname.endsWith('options.html')) return;
-    chrome.runtime.sendMessage({ method: 'agGetStartupState' }, (resp) => {
+    chrome.runtime.sendMessage({ method: 'ogGetStartupState' }, (resp) => {
       if (!resp) return;
-      if (resp.scriptCount === 0) {
-        showOnboardingModal();
-      }
-      if (resp.proposals && resp.proposals.length) {
-        processLocalSyncProposals(resp.proposals);
-      }
+      if (resp.scriptCount === 0) showOnboardingModal();
+      if (resp.proposals && resp.proposals.length) processLocalSyncProposals(resp.proposals);
     });
   }
 
   const domObserver = new MutationObserver(() => {
     document.querySelectorAll('.CodeMirror-editor').forEach(mountToolbar);
     injectLocalSyncControls();
+    hideExternalCloudSyncOptions();
   });
 
   function init() {
     document.querySelectorAll('.CodeMirror-editor').forEach(mountToolbar);
     injectLocalSyncControls();
+    hideExternalCloudSyncOptions();
     checkEmptyStateAndSync();
     if (document.body) {
       domObserver.observe(document.body, { childList: true, subtree: true });

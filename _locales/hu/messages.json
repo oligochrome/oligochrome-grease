@@ -41,7 +41,7 @@
       "message": "Hozzáad"
    },
    "Add_TM_to_CSP": {
-      "message": "Add hozzá a AlcoolGrease-t az oldal tartalmi biztonság irányelvéhez (TBI), ha van ilyen"
+      "message": "Add hozzá a Oligochrome Grease-t az oldal tartalmi biztonság irányelvéhez (TBI), ha van ilyen"
    },
    "Add_Tag": {
       "message": "Címke hozzáadása"
@@ -77,8 +77,8 @@
    "All_script_settings_will_be_reset_": {
       "message": "Minden szkript beállítás visszaállításra fog kerülni!"
    },
-   "Allow_AlcoolGrease_to_collect_anonymous_statistics": {
-      "message": "Engedélyezze AlcoolGrease névtelen statisztikák gyűjtését egy saját üzemeltetésű Matomo telepítésen keresztül. Ez segíti a AlcoolGrease javítását és a döntésemet abban, hogy a AlcoolGrease-t milyen kritériák alapján fejlesszem. Kapcsold ki, ha ez nem tetszik."
+   "Allow_Oligochrome Grease_to_collect_anonymous_statistics": {
+      "message": "Engedélyezze Oligochrome Grease névtelen statisztikák gyűjtését egy saját üzemeltetésű Matomo telepítésen keresztül. Ez segíti a Oligochrome Grease javítását és a döntésemet abban, hogy a Oligochrome Grease-t milyen kritériák alapján fejlesszem. Kapcsold ki, ha ez nem tetszik."
    },
    "Allow_headers_to_be_modified_by_scripts": {
       "message": "HTTP fejlécek szkript általi módosításának engedélyezése"
@@ -93,7 +93,7 @@
       "message": "Importálás során hiba lépett fel."
    },
    "An_internal_error_occured_Do_you_want_to_visit_the_forum_": {
-      "message": "Egy belső hiba lépett fel. Emennyiben ez a hiba a Chrome újraindítása után is fent áll, akkor nyomj OK-t és jelentsd be a hibát a fórumon. \n\n Meg akarod látogatni a AlcoolGrease forumot? "
+      "message": "Egy belső hiba lépett fel. Emennyiben ez a hiba a Chrome újraindítása után is fent áll, akkor nyomj OK-t és jelentsd be a hibát a fórumon. \n\n Meg akarod látogatni a Oligochrome Grease forumot? "
    },
    "Anonymous_statistics": {
       "message": "Névtelen statisztika"
@@ -111,7 +111,7 @@
       "message": "Frissítés alkalmazása"
    },
    "Are_you_sure_that_you_don_t_want_to_be_notified_of_updates_": {
-      "message": "Amikor a böngésződ a AlcoolGrease-t frissíti akkor újra az újra is indítja. Sajnos, ez lehet, hogy elrontja az éppen futó szkripteket! \n\n Tehát biztos, hogy nem akarsz értesülni a frissítésekről?"
+      "message": "Amikor a böngésződ a Oligochrome Grease-t frissíti akkor újra az újra is indítja. Sajnos, ez lehet, hogy elrontja az éppen futó szkripteket! \n\n Tehát biztos, hogy nem akarsz értesülni a frissítésekről?"
    },
    "Attention_Can_not_display_all_excludes_": {
       "message": "Figyelem: A kizáró lista megrövidült.\nKérlek, ellenőrizd manuálisan!"
@@ -191,10 +191,10 @@
       "message": "Klasszikus"
    },
    "Click_here_to_allow_TM_to_make_use_of_a_proxy": {
-      "message": "Kattints ide a AlcoolGrease proxy használatának engedélyezéséhez."
+      "message": "Kattints ide a Oligochrome Grease proxy használatának engedélyezéséhez."
    },
    "Click_here_to_allow_TM_to_start_downloads": {
-      "message": "Az OK-ra kattintás engedélyezi a AlcoolGrease instant letöltés funkcióját."
+      "message": "Az OK-ra kattintás engedélyezi a Oligochrome Grease instant letöltés funkcióját."
    },
    "Click_here_to_install_it_": {
       "message": "Kattints ide a telepítéshez."
@@ -417,7 +417,7 @@
       "message": "Importált"
    },
    "Include_TM_settings": {
-      "message": "AlcoolGrease beállítások hozzáadása"
+      "message": "Oligochrome Grease beállítások hozzáadása"
    },
    "Include_s__": {
       "message": "Hozzárendelés(ek)"
@@ -649,8 +649,8 @@
    "Resources": {
       "message": "Források"
    },
-   "Restart_AlcoolGrease": {
-      "message": "AlcoolGrease újraindítása"
+   "Restart_Oligochrome Grease": {
+      "message": "Oligochrome Grease újraindítása"
    },
    "Run_at": {
       "message": "Futtasd ekkor"
@@ -670,8 +670,8 @@
    "Save_to_disk": {
       "message": "Lemezre ment"
    },
-   "Scan_the_QR_code_to_use_AlcoolGrease_on_your_phone_or_tablet_": {
-      "message": "Olvasd be a QR kódot a AlcoolGrease használatához a telefonodon vagy táblagépeden!"
+   "Scan_the_QR_code_to_use_Oligochrome Grease_on_your_phone_or_tablet_": {
+      "message": "Olvasd be a QR kódot a Oligochrome Grease használatához a telefonodon vagy táblagépeden!"
    },
    "Script_Blacklist_Source": {
       "message": "Szkript feketelista forrás"
@@ -757,7 +757,7 @@
       "message": "Szinkronizáció típusa"
    },
    "Synchronize_your_scripts_across_browsers_and_operation_systems": {
-      "message": "Szkript szinkronizáció (AlcoolGrease Külső Szkript Lista Hozzáférés)"
+      "message": "Szkript szinkronizáció (Oligochrome Grease Külső Szkript Lista Hozzáférés)"
    },
    "System_Tags": {
       "message": "Rendszer címkék"
@@ -774,17 +774,17 @@
    "Tags": {
       "message": "Címkék"
    },
-   "AlcoolGrease_has_no_file_access_permission_": {
-      "message": "A AlcoolGrease –nak nincs jogosultsága a helyi fájlokhoz!"
+   "Oligochrome Grease_has_no_file_access_permission_": {
+      "message": "A Oligochrome Grease –nak nincs jogosultsága a helyi fájlokhoz!"
    },
-   "AlcoolGrease_is_available_on_mobile_platforms": {
-      "message": "A AlcoolGrease elérhető mobil platformokon is!"
+   "Oligochrome Grease_is_available_on_mobile_platforms": {
+      "message": "A Oligochrome Grease elérhető mobil platformokon is!"
    },
-   "AlcoolGrease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
-      "message": "A AlcoolGrease lehet hogy nem tud hozzáférést nyújtani nem biztonságos kontextushoz (unsafeWindow, oldal funkciók és változók) ha ez ki van kapcsolva."
+   "Oligochrome Grease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
+      "message": "A Oligochrome Grease lehet hogy nem tud hozzáférést nyújtani nem biztonságos kontextushoz (unsafeWindow, oldal funkciók és változók) ha ez ki van kapcsolva."
    },
-   "AlcoolGrease_won_t_inject_into_other_tab_types_anymore_": {
-      "message": "A AlcoolGrease nem fog beinjektálni más tabulátor típusokba!"
+   "Oligochrome Grease_won_t_inject_into_other_tab_types_anymore_": {
+      "message": "A Oligochrome Grease nem fog beinjektálni más tabulátor típusokba!"
    },
    "Temporary": {
       "message": "Idéglenesen"
@@ -872,8 +872,8 @@
    "This_will_remove_all_scripts_and_reset_all_settings_Ok_": {
       "message": "Biztosan el akarod távolítani az összes szkriptet és vissza akarod állítani az összes beállítást?"
    },
-   "This_will_restart_AlcoolGrease_Ok_": {
-      "message": "Biztosan újra akarod indítani a AlcoolGrease-t?"
+   "This_will_restart_Oligochrome Grease_Ok_": {
+      "message": "Biztosan újra akarod indítani a Oligochrome Grease-t?"
    },
    "Toggle_Enable": {
       "message": "Be/Ki kapcsol"
@@ -916,7 +916,7 @@
       "message": "Frissítés"
    },
    "Update_Notification": {
-      "message": "AG frissítési értesítés mutatása "
+      "message": "OG frissítési értesítés mutatása "
    },
    "Update_URL_": {
       "message": "Frissítési URL"
@@ -987,7 +987,7 @@
       "message": "UserScript frissítése"
    },
    "Your_language_is_not_supported__Click_here_to_get_intructions_how_to_translate_TM_": {
-      "message": "A nyelved jelenleg nem támogatott?\nKattints ide ahhoz, hogy megtudd, hogy hogyan fordíthatod le a AlcoolGrease-t."
+      "message": "A nyelved jelenleg nem támogatott?\nKattints ide ahhoz, hogy megtudd, hogy hogyan fordíthatod le a Oligochrome Grease-t."
    },
    "Your_whitelist_seems_to_include_executable_files_This_means_your_userscripts_may_download_malware_or_spyware_to_your_harddisk_": {
       "message": "Úgy tűnik a fehérlistád futtatható fájl kiterjesztéseket tartalmaz!\nEz azt jelenti, hogy a userscriptek letölthetnek rosszindulatú vagy kémkedő alkalmazásokat!"
@@ -1002,28 +1002,28 @@
       "message": "Change the web at will with userscripts"
    },
    "extName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extNameBeta": {
-      "message": "AlcoolGrease BETA"
+      "message": "Oligochrome Grease BETA"
    },
    "extNameClassic": {
-      "message": "AlcoolGrease Classic"
+      "message": "Oligochrome Grease Classic"
    },
    "extNameLegacy": {
-      "message": "AlcoolGrease Legacy"
+      "message": "Oligochrome Grease Legacy"
    },
    "extShortName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extShortNameBeta": {
-      "message": "AG BETA"
+      "message": "OG BETA"
    },
    "extShortNameClassic": {
-      "message": "AG Classic"
+      "message": "OG Classic"
    },
    "extShortNameLegacy": {
-      "message": "AG Legacy"
+      "message": "OG Legacy"
    },
    "fatal_error": {
       "message": "végzetes hiba"

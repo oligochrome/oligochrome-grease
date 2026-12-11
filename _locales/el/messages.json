@@ -135,8 +135,8 @@
    "Add_Tag_to_System": {
       "message": "Προσθήκη ετικέτας στη λίστα του συστήματος"
    },
-   "Add_AlcoolGrease_to_the_site_s_content_csp": {
-      "message": "Προσθήκη του AlcoolGrease στο CSP της HTML"
+   "Add_Oligochrome Grease_to_the_site_s_content_csp": {
+      "message": "Προσθήκη του Oligochrome Grease στο CSP της HTML"
    },
    "Add_as_0clude0": {
       "message": "Προσθήκη ως $clude$",
@@ -175,8 +175,8 @@
    "All_tabs": {
       "message": "Όλες οι καρτέλες"
    },
-   "Allow_AlcoolGrease_to_collect_anonymous_statistics": {
-      "message": "Επιτρέψτε στο AlcoolGrease να συλλέγει ανώνυμα στατιστικά στοιχεία μέσω μιας αυτο-φιλοξενούμενης εγκατάστασης Matomo. Αυτό βοηθάει στη βελτίωση του AlcoolGrease και στον καθορισμό των κριτηρίων για το που πρέπει να εστιάσει η ανάπτυξη. Απενεργοποιήστε το, αν δε σας αρέσει."
+   "Allow_Oligochrome Grease_to_collect_anonymous_statistics": {
+      "message": "Επιτρέψτε στο Oligochrome Grease να συλλέγει ανώνυμα στατιστικά στοιχεία μέσω μιας αυτο-φιλοξενούμενης εγκατάστασης Matomo. Αυτό βοηθάει στη βελτίωση του Oligochrome Grease και στον καθορισμό των κριτηρίων για το που πρέπει να εστιάσει η ανάπτυξη. Απενεργοποιήστε το, αν δε σας αρέσει."
    },
    "Allow_communication_with_cooperate_pages": {
       "message": "Δικαίωμα επικοινωνίας με συνεργαζόμενες σελίδες"
@@ -218,7 +218,7 @@
       "message": "Παρουσιάστηκε σφάλμα κατά την εισαγωγή."
    },
    "An_internal_error_occured_Do_you_want_to_visit_the_forum_": {
-      "message": "Παρουσιάστηκε εσωτερικό σφάλμα. Αν το πρόβλημα παραμείνει και μετά την επανεκκίνηση του φυλλομετρητή, πατήστε Εντάξει και αναφέρετε το θέμα στη Δημόσια Συζήτηση.\n\nΘέλετε να επισκεφτείτε τη Δημόσια Συζήτηση του AlcoolGrease;"
+      "message": "Παρουσιάστηκε εσωτερικό σφάλμα. Αν το πρόβλημα παραμείνει και μετά την επανεκκίνηση του φυλλομετρητή, πατήστε Εντάξει και αναφέρετε το θέμα στη Δημόσια Συζήτηση.\n\nΘέλετε να επισκεφτείτε τη Δημόσια Συζήτηση του Oligochrome Grease;"
    },
    "Anonymous_statistics": {
       "message": "Ανώνυμα στατιστικά"
@@ -262,7 +262,7 @@
       "message": "Εφαρμογή ενημερώσεων"
    },
    "Are_you_sure_that_you_don_t_want_to_be_notified_of_updates_": {
-      "message": "Όταν το AlcoolGrease ενημερώνετε από τον φυλλομετρητή σας, επανεκκινείται. Δυστυχώς, αυτό μπορεί να προκαλέσει πρόβλημα στους κώδικες που ήδη εκτελούνται!\n\nΓια αυτό ξαναρωτάμε αν, σίγουρα, δε θέλετε να ειδοποιήστε για τις ενημερώσεις;"
+      "message": "Όταν το Oligochrome Grease ενημερώνετε από τον φυλλομετρητή σας, επανεκκινείται. Δυστυχώς, αυτό μπορεί να προκαλέσει πρόβλημα στους κώδικες που ήδη εκτελούνται!\n\nΓια αυτό ξαναρωτάμε αν, σίγουρα, δε θέλετε να ειδοποιήστε για τις ενημερώσεις;"
    },
    "Ask_if_unknown": {
       "message": "Ερώτηση αν είναι άγνωστο"
@@ -395,7 +395,7 @@
       "message": "Εκκαθάριση Όλων"
    },
    "Click_here_to_allow_TM_to_access_the_following_hosts_0hostlist0": {
-      "message": "Πατήστε Εντάξει ώστε να επιτρέπεται στο AlcoolGrease να έχει πρόσβαση στα ακόλουθα:\n\n$hostlist$",
+      "message": "Πατήστε Εντάξει ώστε να επιτρέπεται στο Oligochrome Grease να έχει πρόσβαση στα ακόλουθα:\n\n$hostlist$",
       "placeholders": {
          "hostlist": {
             "content": "$1"
@@ -403,10 +403,10 @@
       }
    },
    "Click_here_to_allow_TM_to_make_use_of_a_proxy": {
-      "message": "Πατήστε Εντάξει ώστε να επιτρέπεται στο AlcoolGrease να χρησιμοποιήσει πρώτους."
+      "message": "Πατήστε Εντάξει ώστε να επιτρέπεται στο Oligochrome Grease να χρησιμοποιήσει πρώτους."
    },
    "Click_here_to_allow_TM_to_start_downloads": {
-      "message": "Πατήστε Εντάξει ώστε να επιτρέπεται στο AlcoolGrease να εκκινεί τις άμεσες λήψεις."
+      "message": "Πατήστε Εντάξει ώστε να επιτρέπεται στο Oligochrome Grease να εκκινεί τις άμεσες λήψεις."
    },
    "Click_here_to_install_it_": {
       "message": "Πατήστε εδώ για να το εγκαταστήσετε."
@@ -848,7 +848,7 @@
       }
    },
    "Include_TM_settings": {
-      "message": "Συμπερίληψη ρυθμίσεων του AlcoolGrease"
+      "message": "Συμπερίληψη ρυθμίσεων του Oligochrome Grease"
    },
    "Include_s__": {
       "message": "Συμπερίληψη(εις)"
@@ -943,8 +943,8 @@
    "Learn_more": {
       "message": "Μάθετε περισσότερα"
    },
-   "Limited_runtime_host_permissions_might_break_some_AlcoolGrease_features_": {
-      "message": "Η περιορισμένη αδειοδότηση εκτέλεσης μπορεί να μην επιτρέπει την απρόσκοπτη λειτουργία ορισμένων χαρακτηριστικών του AlcoolGrease όπως την ενημέρωση κώδικα, το GM_xmlhttpRequest και άλλα!"
+   "Limited_runtime_host_permissions_might_break_some_Oligochrome Grease_features_": {
+      "message": "Η περιορισμένη αδειοδότηση εκτέλεσης μπορεί να μην επιτρέπει την απρόσκοπτη λειτουργία ορισμένων χαρακτηριστικών του Oligochrome Grease όπως την ενημέρωση κώδικα, το GM_xmlhttpRequest και άλλα!"
    },
    "Line_Case_Insensitive": {
       "message": "Χωρίς ταίριασμα πεζών-κεφαλαίων Γραμμής"
@@ -1256,8 +1256,8 @@
    "Resources": {
       "message": "Πηγές"
    },
-   "Restart_AlcoolGrease": {
-      "message": "Επανεκκίνηση AlcoolGrease"
+   "Restart_Oligochrome Grease": {
+      "message": "Επανεκκίνηση Oligochrome Grease"
    },
    "Restore": {
       "message": "Ανάκτηση"
@@ -1286,8 +1286,8 @@
    "Save_to_disk": {
       "message": "Αποθήκευση στο δίσκο"
    },
-   "Scan_the_QR_code_to_use_AlcoolGrease_on_your_phone_or_tablet_": {
-      "message": "Σαρώστε τον κωδικό QR για να χρησιμοποιήσετε το AlcoolGrease στο τηλέφωνο ή το tablet σας."
+   "Scan_the_QR_code_to_use_Oligochrome Grease_on_your_phone_or_tablet_": {
+      "message": "Σαρώστε τον κωδικό QR για να χρησιμοποιήσετε το Oligochrome Grease στο τηλέφωνο ή το tablet σας."
    },
    "Script_0name0_is_slowing_down_some_page_loads_": {
       "message": "Ο κώδικας χρήστη «$name$» καθυστερεί τη φόρτωση των σελίδων σας",
@@ -1502,29 +1502,29 @@
    "Tags": {
       "message": "Ετικέτες"
    },
-   "AlcoolGrease_and_script_version": {
-      "message": "AlcoolGrease + έκδοση κώδικα"
+   "Oligochrome Grease_and_script_version": {
+      "message": "Oligochrome Grease + έκδοση κώδικα"
    },
-   "AlcoolGrease_has_no_access_to_this_page": {
-      "message": "Το AlcoolGrease δεν έχει πρόσβαση σε αυτή τη σελίδα"
+   "Oligochrome Grease_has_no_access_to_this_page": {
+      "message": "Το Oligochrome Grease δεν έχει πρόσβαση σε αυτή τη σελίδα"
    },
-   "AlcoolGrease_has_no_file_access_permission_": {
-      "message": "Το AlcoolGrease δεν έχει πρόσβαση σε τοπικά αρχεία!"
+   "Oligochrome Grease_has_no_file_access_permission_": {
+      "message": "Το Oligochrome Grease δεν έχει πρόσβαση σε τοπικά αρχεία!"
    },
-   "AlcoolGrease_is_available_on_mobile_platforms": {
-      "message": "Το AlcoolGrease είναι διαθέσιμο σε κινητές πλατφόρμες"
+   "Oligochrome Grease_is_available_on_mobile_platforms": {
+      "message": "Το Oligochrome Grease είναι διαθέσιμο σε κινητές πλατφόρμες"
    },
-   "AlcoolGrease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
-      "message": "Το AlcoolGrease ίσως να μην μπορεί να παρέχει πρόσβαση σε μη ασφαλές περιεχόμενο (unsafeWindow, συναρτήσεις σελίδας και μεταβλητές) όταν αυτό είναι απενεργοποιημένο."
+   "Oligochrome Grease_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
+      "message": "Το Oligochrome Grease ίσως να μην μπορεί να παρέχει πρόσβαση σε μη ασφαλές περιεχόμενο (unsafeWindow, συναρτήσεις σελίδας και μεταβλητές) όταν αυτό είναι απενεργοποιημένο."
    },
-   "AlcoolGrease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
-      "message": "Το AlcoolGrease πρέπει να επανεκκινηθεί για εφαρμογή αυτής της αλλαγής.\n\nΘέλετε να συνεχίσετε;"
+   "Oligochrome Grease_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
+      "message": "Το Oligochrome Grease πρέπει να επανεκκινηθεί για εφαρμογή αυτής της αλλαγής.\n\nΘέλετε να συνεχίσετε;"
    },
-   "AlcoolGrease_version": {
-      "message": "Μόνο έκδοση του AlcoolGrease"
+   "Oligochrome Grease_version": {
+      "message": "Μόνο έκδοση του Oligochrome Grease"
    },
-   "AlcoolGrease_won_t_inject_into_other_tab_types_anymore_": {
-      "message": "Το AlcoolGrease δεν θα ενσωματώνεται πλέον σε άλλους τύπους καρτελών!"
+   "Oligochrome Grease_won_t_inject_into_other_tab_types_anymore_": {
+      "message": "Το Oligochrome Grease δεν θα ενσωματώνεται πλέον σε άλλους τύπους καρτελών!"
    },
    "Templates": {
       "message": "Πρότυπα"
@@ -1607,8 +1607,8 @@
    "This_is_a_userscript": {
       "message": "Αυτός είναι κώδικας χρήστη σε Javascript"
    },
-   "This_option_allows_the_AlcoolGrease_homepage_and_some_script_hosting_pages_to_determine_the_AlcoolGrease_version_and_whether_a_script_is_installed_": {
-      "message": "Αυτή η επιλογή επιτρέπει στην ιστοσελίδα του AlcoolGrease και κάποιες σελίδες φιλοξενίας κώδικα να καθορίζουν την έκδοση του AlcoolGrease και κάποιες βασικές πληροφορίες κώδικα (αν είναι εγκατεστημένος, την έκδοση, αν έχει ενεργοποιηθεί)."
+   "This_option_allows_the_Oligochrome Grease_homepage_and_some_script_hosting_pages_to_determine_the_Oligochrome Grease_version_and_whether_a_script_is_installed_": {
+      "message": "Αυτή η επιλογή επιτρέπει στην ιστοσελίδα του Oligochrome Grease και κάποιες σελίδες φιλοξενίας κώδικα να καθορίζουν την έκδοση του Oligochrome Grease και κάποιες βασικές πληροφορίες κώδικα (αν είναι εγκατεστημένος, την έκδοση, αν έχει ενεργοποιηθεί)."
    },
    "This_script_does_not_provide_any__include_information_": {
       "message": "Αυτός ο κώδικας δεν περιέχει καμιά πληροφορία συμπερίληψης (@include)."
@@ -1626,7 +1626,7 @@
       "message": "Αυτός ο κώδικας είναι στη μαύρη λίστα!"
    },
    "This_script_stores_data": {
-      "message": "Αυτός ο κώδικας αποθηκεύει δεδομένα στο AlcoolGrease."
+      "message": "Αυτός ο κώδικας αποθηκεύει δεδομένα στο Oligochrome Grease."
    },
    "This_script_was_deleted": {
       "message": "Αυτός ο κώδικας διαγράφτηκε"
@@ -1654,7 +1654,7 @@
       "message": "Αυτός ο κώδικας δεν εκτελέστηκε"
    },
    "This_script_was_not_executed_yet": {
-      "message": "Ο κώδικας δεν έχει εκτελεστεί ακόμα\n\nΠιθανοί λόγοι: Όταν φορτώθηκε η σελίδα...\n1. Το AlcoolGrease δεν ήταν έτοιμο.\n2. Ο κώδικας δεν υπήρχε ή ήταν απενεργοποιημένος.\n3. Το URL δεν ταιριάζει (συνηθισμένο σε εφαρμογές μονής σελίδας, που τροποποιούν το URL μέσω JavaScript)\n\nΕνεργοποιήστε και/ή επαναφορτώστε την καρτέλα ή χρησιμοποιήστε ένα πιο γενικό `@match` και ανιχνεύστε τις αλλαγές URL με `window.onurlchange`."
+      "message": "Ο κώδικας δεν έχει εκτελεστεί ακόμα\n\nΠιθανοί λόγοι: Όταν φορτώθηκε η σελίδα...\n1. Το Oligochrome Grease δεν ήταν έτοιμο.\n2. Ο κώδικας δεν υπήρχε ή ήταν απενεργοποιημένος.\n3. Το URL δεν ταιριάζει (συνηθισμένο σε εφαρμογές μονής σελίδας, που τροποποιούν το URL μέσω JavaScript)\n\nΕνεργοποιήστε και/ή επαναφορτώστε την καρτέλα ή χρησιμοποιήστε ένα πιο γενικό `@match` και ανιχνεύστε τις αλλαγές URL με `window.onurlchange`."
    },
    "This_tag_is_not_part_of_the_system_tag_list_": {
       "message": "Αυτή η ετικέτα δεν είναι μέρος της λίστας ετικετών του συστήματος"
@@ -1676,8 +1676,8 @@
    "This_will_remove_all_scripts_and_reset_all_settings_Ok_": {
       "message": "Θέλετε, σίγουρα, να απομακρύνετε όλους του κώδικες και να επαναφέρετε όλες τις ρυθμίσεις;"
    },
-   "This_will_restart_AlcoolGrease_Ok_": {
-      "message": "Θέλετε, σίγουρα, να επανεκκινήσετε το AlcoolGrease;"
+   "This_will_restart_Oligochrome Grease_Ok_": {
+      "message": "Θέλετε, σίγουρα, να επανεκκινήσετε το Oligochrome Grease;"
    },
    "Today": {
       "message": "Σήμερα"
@@ -1773,7 +1773,7 @@
       "message": "Ενημέρωση"
    },
    "Update_Notification": {
-      "message": "Προβολή ειδοποίησης ενημέρωσης AG"
+      "message": "Προβολή ειδοποίησης ενημέρωσης OG"
    },
    "Update_URL_": {
       "message": "Ενημέρωση URL"
@@ -1898,13 +1898,13 @@
       "message": "Ενημέρωση κώδικα χρήστη"
    },
    "You_can_add_your_custom_CSS_rules_here_": {
-      "message": "Μπορείτε να προσθέσετε τους δικούς σας κανόνες CSS από το περιβάλλον χρήστη του AlcoolGrease εδώ. Στην περίπτωση που αυτό προκαλέσει κάποιο πρόβλημα, μπορείτε να επαναφέρετε την προεπιλεγμένη διάταξη προσθέτοντας το «?layout=reset» στο URL της σελίδας των ρυθμίσεων."
+      "message": "Μπορείτε να προσθέσετε τους δικούς σας κανόνες CSS από το περιβάλλον χρήστη του Oligochrome Grease εδώ. Στην περίπτωση που αυτό προκαλέσει κάποιο πρόβλημα, μπορείτε να επαναφέρετε την προεπιλεγμένη διάταξη προσθέτοντας το «?layout=reset» στο URL της σελίδας των ρυθμίσεων."
    },
    "You_can_add_your_custom_linter_config_here_": {
       "message": "Μπορείτε να προσθέσετε τη δική σας προσαρμοσμένη ρύθμιση linter εδώ."
    },
    "Your_language_is_not_supported__Click_here_to_get_intructions_how_to_translate_TM_": {
-      "message": "Η γλώσσα σας δεν υποστηρίζεται;\nΠατήστε εδώ για να λάβετε οδηγίες πως να μεταφράσετε το AlcoolGrease."
+      "message": "Η γλώσσα σας δεν υποστηρίζεται;\nΠατήστε εδώ για να λάβετε οδηγίες πως να μεταφράσετε το Oligochrome Grease."
    },
    "Your_whitelist_seems_to_include_executable_files_This_means_your_userscripts_may_download_malware_or_spyware_to_your_harddisk_": {
       "message": "Η λευκή σας λίστα φαίνεται να περιλαμβάνει εκτελέσιμα αρχεία!\nΑυτό σημαίνει ότι οι κώδικές χρήστη σας μπορεί να λάβουν κακόβουλο ή κατασκοπευτικό λογισμικό στο σκληρό σας δίσκο!!"
@@ -1925,28 +1925,28 @@
       "message": "Change the web at will with userscripts"
    },
    "extName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extNameBeta": {
-      "message": "AlcoolGrease BETA"
+      "message": "Oligochrome Grease BETA"
    },
    "extNameClassic": {
-      "message": "AlcoolGrease Classic"
+      "message": "Oligochrome Grease Classic"
    },
    "extNameLegacy": {
-      "message": "AlcoolGrease Legacy"
+      "message": "Oligochrome Grease Legacy"
    },
    "extShortName": {
-      "message": "AlcoolGrease"
+      "message": "Oligochrome Grease"
    },
    "extShortNameBeta": {
-      "message": "AG BETA"
+      "message": "OG BETA"
    },
    "extShortNameClassic": {
-      "message": "AG Classic"
+      "message": "OG Classic"
    },
    "extShortNameLegacy": {
-      "message": "AG Legacy"
+      "message": "OG Legacy"
    },
    "fatal_error": {
       "message": "Ανεπανόρθωτο σφάλμα"
